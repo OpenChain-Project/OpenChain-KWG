@@ -34,7 +34,7 @@
     "update:pkg:hugo": "npm install --save-dev --save-exact hugo-extended@latest"
   },
   "devDependencies": {
-    "autoprefixer": "^10.7.0",
+    "autoprefixer": "^10.7.1",
     "cross-env": "^10.0.0",
     "hugo-extended": "0.170.1",
     "postcss": "^8.5.34",
