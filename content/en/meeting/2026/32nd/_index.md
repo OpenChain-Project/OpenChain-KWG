@@ -154,9 +154,10 @@ draft: false
 
 <div class="kwg-conf-speakers">
   <div class="kwg-conf-speaker">
+    <img class="kwg-conf-speaker__photo" loading="lazy" src="jihyun-lee.jpg" alt="Jihyun Lee">
     <div class="kwg-conf-speaker__name">Jihyun Lee, Senior Manager</div>
     <div class="kwg-conf-speaker__role">Hyundai AutoEver · Session 1</div>
-    <p class="kwg-conf-speaker__bio">An open source license compliance specialist at Hyundai AutoEver. Develops and operates tools that automate compliance work, and improves the environment for checking open source use at the development stage.</p>
+    <p class="kwg-conf-speaker__bio">An open source license compliance specialist at Hyundai AutoEver. Oversees the systems used for compliance work, and supports license reviews and improves and manages the checking environment so that Hyundai AutoEver can use open source safely.</p>
   </div>
   <div class="kwg-conf-speaker">
     <img class="kwg-conf-speaker__photo" loading="lazy" src="jinyoung-chae.jpg" alt="Jinyoung Chae">
