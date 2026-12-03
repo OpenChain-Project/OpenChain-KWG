@@ -154,9 +154,10 @@ draft: false
 
 <div class="kwg-conf-speakers">
   <div class="kwg-conf-speaker">
+    <img class="kwg-conf-speaker__photo" loading="lazy" src="jihyun-lee.jpg" alt="이지현 책임">
     <div class="kwg-conf-speaker__name">이지현 책임</div>
     <div class="kwg-conf-speaker__role">현대오토에버 · Session 1</div>
-    <p class="kwg-conf-speaker__bio">현대오토에버에서 오픈소스 라이선스 컴플라이언스를 담당하는 전문가입니다. 컴플라이언스 업무를 자동화하는 도구를 직접 개발하고 운영하며, 개발 단계에서 오픈소스 사용을 점검하는 환경을 개선하고 있습니다.</p>
+    <p class="kwg-conf-speaker__bio">현대오토에버에서 오픈소스 라이선스 컴플라이언스를 담당하는 전문가입니다. 컴플라이언스 업무를 위한 시스템들을 총괄하고 있으며, 현대오토에버의 안전한 오픈소스 사용을 위해 라이선스 검토 지원, 점검 환경 개선 및 관리를 수행하고 있습니다.</p>
   </div>
   <div class="kwg-conf-speaker">
     <img class="kwg-conf-speaker__photo" loading="lazy" src="jinyoung-chae.jpg" alt="채진영 프로">
