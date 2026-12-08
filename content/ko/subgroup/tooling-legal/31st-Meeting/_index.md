@@ -2,7 +2,7 @@
 title: "31st Meeting"
 linkTitle: "31st Meeting"
 weight: 13
-date: 2026-12-17
+date: 2025-01-01
 type: docs
 categories: ["Tooling&Legal"]
 tags: []

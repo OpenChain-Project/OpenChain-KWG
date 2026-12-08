@@ -2,7 +2,7 @@
 title: "31st Meeting"
 linkTitle: "31st Meeting"
 weight: 13
-date: 2026-12-17
+date: 2024-11-10
 type: docs
 description: Tooling & Legal Subgroup 31st Meeting
 ---
