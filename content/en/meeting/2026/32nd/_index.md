@@ -94,6 +94,7 @@ draft: false
       <div class="kwg-conf-tl__title">Session 2. The PQC Transition Through Open Source</div>
       <div class="kwg-conf-tl__by">Jinyoung Chae · Samsung SDS</div>
       <p class="kwg-conf-tl__desc">Why we need to switch to post-quantum cryptography (PQC), the new algorithms, the state of open source implementations, and how to migrate.</p>
+      <a class="kwg-conf-tl__slide" href="https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2026/32nd-session2-pqc-transition.pdf" target="_blank" rel="noopener">Slides (PDF)</a>
     </div>
   </div>
   <div class="kwg-conf-tl kwg-conf-tl--muted">
@@ -120,6 +121,7 @@ draft: false
       <div class="kwg-conf-tl__title">Session 4. 2026, A Growth Diary of the 3-Year-Old OSORI</div>
       <div class="kwg-conf-tl__by">Soim Kim, Senior Manager · LG Electronics</div>
       <p class="kwg-conf-tl__desc">Shares the 2026 updates of OSORI.</p>
+      <a class="kwg-conf-tl__slide" href="https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2026/32nd-session4-osori-2026.pdf" target="_blank" rel="noopener">Slides (PDF)</a>
     </div>
   </div>
   <div class="kwg-conf-tl">

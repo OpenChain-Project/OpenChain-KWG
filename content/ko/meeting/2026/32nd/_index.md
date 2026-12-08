@@ -94,6 +94,7 @@ draft: false
       <div class="kwg-conf-tl__title">Session 2. 오픈소스로 보는 PQC 전환</div>
       <div class="kwg-conf-tl__by">채진영 프로 · 삼성SDS</div>
       <p class="kwg-conf-tl__desc">양자내성암호(PQC, Post-Quantum Cryptography)로 왜 바꿔야 하는지, 새 알고리즘과 오픈소스 현황, 전환 방법을 살펴봅니다.</p>
+      <a class="kwg-conf-tl__slide" href="https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2026/32nd-session2-pqc-transition.pdf" target="_blank" rel="noopener">발표자료 (PDF)</a>
     </div>
   </div>
   <div class="kwg-conf-tl kwg-conf-tl--muted">
@@ -120,6 +121,7 @@ draft: false
       <div class="kwg-conf-tl__title">Session 4. 2026, 3살 오소리 성장일기</div>
       <div class="kwg-conf-tl__by">김소임 책임 · LG전자</div>
       <p class="kwg-conf-tl__desc">오소리(OSORI)의 2026년 업데이트를 공유합니다.</p>
+      <a class="kwg-conf-tl__slide" href="https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2026/32nd-session4-osori-2026.pdf" target="_blank" rel="noopener">발표자료 (PDF)</a>
     </div>
   </div>
   <div class="kwg-conf-tl">
