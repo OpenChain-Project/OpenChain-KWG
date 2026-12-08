@@ -23,12 +23,12 @@ draft: false
   <div class="kwg-conf-hero__body">
     <p class="kwg-conf-hero__eyebrow">32nd Meeting</p>
     <h1 class="kwg-conf-hero__title">현대오토에버에서 만나는 OpenChain KWG 정기 모임</h1>
-    <p class="kwg-conf-hero__sub">오픈소스 컴플라이언스 담당자들이 모여 사례를 나누고 실무 네트워크를 넓히는 자리입니다. 세부 프로그램은 확정되는 대로 이 페이지에 반영합니다.</p>
+    <p class="kwg-conf-hero__sub">오픈소스 컴플라이언스 담당자들이 모여 사례를 나누고 실무 네트워크를 넓히는 자리입니다.</p>
     <div class="kwg-conf-hero__meta">
       <span><strong>일시</strong> 2026-12-08 (화) 14:00–17:00</span>
       <span><strong>장소</strong> 현대오토에버 · 서울 강남구 삼성동</span>
     </div>
-    <p class="kwg-conf-hero__note">참가 신청과 세부 프로그램은 OpenChain KWG 메일링리스트로 안내됩니다. 가입하시면 신청 링크를 받아보실 수 있습니다.</p>
+    <p class="kwg-conf-hero__note">다음 모임 소식은 OpenChain KWG 메일링리스트로 안내합니다.</p>
     <div class="kwg-conf-hero__cta">
       <a class="kwg-conf-cta" href="../../../about/subscribe/">메일링리스트 가입</a>
     </div>
@@ -147,8 +147,6 @@ draft: false
     </div>
   </div>
 </div>
-
-<p class="kwg-conf-note">세션 제목과 시간은 준비 상황에 따라 조정될 수 있습니다. 확정 내용은 이 페이지와 메일링리스트로 안내드립니다.</p>
 
 ## 발표자 소개
 

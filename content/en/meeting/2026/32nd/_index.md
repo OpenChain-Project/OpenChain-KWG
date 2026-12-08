@@ -23,12 +23,12 @@ draft: false
   <div class="kwg-conf-hero__body">
     <p class="kwg-conf-hero__eyebrow">32nd Meeting</p>
     <h1 class="kwg-conf-hero__title">OpenChain KWG Regular Meeting at Hyundai AutoEver</h1>
-    <p class="kwg-conf-hero__sub">Open source compliance practitioners gather to share cases and expand their professional network. The detailed program will be added to this page as soon as it is confirmed.</p>
+    <p class="kwg-conf-hero__sub">Open source compliance practitioners gather to share cases and expand their professional network.</p>
     <div class="kwg-conf-hero__meta">
       <span><strong>Date</strong> 2026-12-08 (Tue) 14:00–17:00</span>
       <span><strong>Venue</strong> Hyundai AutoEver · Samseong-dong, Gangnam-gu, Seoul</span>
     </div>
-    <p class="kwg-conf-hero__note">Registration and the detailed program are announced via the OpenChain KWG mailing list. Subscribe to receive the sign-up link.</p>
+    <p class="kwg-conf-hero__note">News about upcoming meetings is announced via the OpenChain KWG mailing list.</p>
     <div class="kwg-conf-hero__cta">
       <a class="kwg-conf-cta" href="../../../about/subscribe/">Join the mailing list</a>
     </div>
@@ -147,8 +147,6 @@ draft: false
     </div>
   </div>
 </div>
-
-<p class="kwg-conf-note">Session titles and times may change depending on preparation. Confirmed details will be announced on this page and via the mailing list.</p>
 
 ## Speakers
 
