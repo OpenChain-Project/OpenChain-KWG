@@ -218,6 +218,8 @@ industries:
       - ko: LIG넥스원
         en: LIG Nex1
         logo: lignex1.svg
+      - ko: 한화파워
+        en: Hanwha Power
 
 # 국내 회원사와 성격이 달라 목록 아래에 따로 둔다.
 international:
