@@ -22,4 +22,4 @@ description: Tooling & Legal Subgroup 31st Meeting
 | No | Subject           | Speaker | Slide |
 |----|-----------------|------|------|
 | 0  | Community Updates & New Issues | LG Electronics, Wonjae Park | TBD |
-| 1  | Community Updates & New Issues | LG AI Research, Jeongwon Jo | TBD |
+| 1  | Generative AI Training and Distribution: Intellectual Property Rights in Light of the GEMA v. Suno, GEMA v. OpenAI, and Getty Images v. Stability AI Rulings | LG AI Research, Jeongwon Jo | TBD |
