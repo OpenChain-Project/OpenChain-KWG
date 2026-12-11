@@ -27,7 +27,7 @@ description: Tooling & Legal Subgroup 30th Meeting
 * 현대오토에버
 
 ## Invitee
-* TBD
+* Tjaldur Software
 
 ## Agenda
 | No | Subject           | Speaker | Slide |

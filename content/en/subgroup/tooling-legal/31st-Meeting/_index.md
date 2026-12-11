@@ -10,7 +10,7 @@ description: Tooling & Legal Subgroup 31st Meeting
 ## Schedule
 * Purpose: Tooling and Legal Subgroup 31st Meeting
 * Date: December 17, 2026 (THU)
-* Venue: TBD
+* Venue: OpenUp Center > Ground 4
 
 ## Attendees
 * TBD
@@ -21,4 +21,5 @@ description: Tooling & Legal Subgroup 31st Meeting
 ## Agenda
 | No | Subject           | Speaker | Slide |
 |----|-----------------|------|------|
-| 0  | Community Updates & New Issues | LG Electronics, Wonjae Park | N/A |
+| 0  | Community Updates & New Issues | LG Electronics, Wonjae Park | TBD |
+| 1  | Community Updates & New Issues | LG AI Research, Jeongwon Jo | TBD |

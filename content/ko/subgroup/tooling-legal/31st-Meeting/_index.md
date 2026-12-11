@@ -12,7 +12,7 @@ description: Tooling & Legal Subgroup 31st Meeting
 ## Schedule
 * 목적 : Tooling and Legal Subgroup 31차 회의
 * 일시 : 2026년 12월 17일(목)
-* 장소 : TBD
+* 장소 : OpenUp 센터 (서울시 서초구 서초대로 40길 83 우제빌딩 2층) Ground 4
 
 ## Attendees
 * TBD
@@ -23,4 +23,5 @@ description: Tooling & Legal Subgroup 31st Meeting
 ## Agenda
 | No | Subject           | Speaker | Slide |
 |----|-----------------|------|------|
-| 0  | Community Updates & New Issues | LG전자, 박원재 | N/A |
+| 0  | Community Updates & New Issues | LG전자, 박원재 | TBD |
+| 1  | 생성형AI 학습•배포와 지적재산권 - GEMA v. Suno, GEMA v. OpenAI, Getty Images v. Stability AI 판결을 중심으로 | LG AI연구원, 조정원 | TBD |
