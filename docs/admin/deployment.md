@@ -1,39 +1,15 @@
 # 수정 사항 반영 및 Deployment
 
-develop branch의 수정 사항에 대한 [Review와 Test](review-test.md)가 완료되었으면 이를 master branch에 반영하고 deploy합니다.
-
-## Master branch로 수정사항 Merge
-
-먼저 origin이 OpenChain-Project repository임을 확인합니다.
-
-```bash
-$ git remote -v
-origin  https://github.com/OpenChain-Project/OpenChain-KWG.git (fetch)
-origin  https://github.com/OpenChain-Project/OpenChain-KWG.git (push)
-```
-
-master branch로 checkout하고 origin/master를 pull합니다.
-
-```bash
-$ git checkout master
-$ git pull origin master
-```
-
-그 상태에서 origin/develop을 master branch에 merge하고, origin remote에 push합니다.
-
-```bash
-$ git merge origin/develop
-$ git push origin master
-```
+Pull Request의 [Review와 Test](review-test.md)가 완료되었으면 GitHub 화면에서 **Merge pull request** 버튼을 눌러 `master` branch에 반영합니다. 로컬에서 직접 merge하고 push할 필요는 없습니다.
 
 ## Deployment
 
-OpenChain KWG 웹사이트는 GitHub Actions를 통해 master branch에 push되면 자동으로 GitHub Pages에 배포됩니다.
+`master` branch에 변경이 반영되면 GitHub Actions(`.github/workflows/deploy-github-pages.yml`)가 웹사이트를 빌드해 GitHub Pages에 자동으로 배포합니다. 별도의 배포 스크립트는 없습니다.
 
-수동 배포가 필요한 경우 아래 스크립트를 사용할 수 있습니다.
+배포 진행 상황은 저장소의 [Actions](https://github.com/OpenChain-Project/OpenChain-KWG/actions) 탭에서 확인할 수 있고, 몇 분 뒤 https://korea-wg.openchainproject.org/ 에 반영됩니다.
 
-```bash
-$ ./publish_to_ghpages.sh
-```
+다시 배포해야 할 때는 Actions 탭에서 **Deployment to GitHub Pages** 워크플로를 선택하고 **Run workflow**로 직접 실행합니다.
 
-이 스크립트는 gh-pages branch에 빌드 결과물을 push하여 웹사이트 deploy를 완료합니다.
+## 배포한 변경을 되돌리기
+
+배포 후 문제가 발견되면 해당 Pull Request 화면의 **Revert** 버튼으로 되돌리는 Pull Request를 만들어 Merge합니다. 그러면 이전 상태로 다시 자동 배포됩니다.

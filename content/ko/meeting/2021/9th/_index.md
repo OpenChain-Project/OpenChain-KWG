@@ -116,7 +116,7 @@ aliases:
 - https://github.com/OpenChain-Project/Online-Self-Certification-Web-App
 - https://github.com/OpenChain-Project/conformance-questionnaire
 #### Korea Work Group 블로그 공간 개설
-- 작성 방법: https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Blog-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0
+- 작성 방법: https://github.com/OpenChain-Project/OpenChain-KWG/blob/master/docs/contribute/blog.md
 #### Sub Group
 - Planning Group : KWG 거버넌스 체계 구축, 정기 모임 일정/Agenda, 주요 의사결정, 회의록 작성, 굿즈 제작 등
 - Conformance Group: OpenChain 인증 획득 준비 및 정보 공유
