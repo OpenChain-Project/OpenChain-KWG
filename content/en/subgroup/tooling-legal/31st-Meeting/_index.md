@@ -23,3 +23,5 @@ description: Tooling & Legal Subgroup 31st Meeting
 |----|-----------------|------|------|
 | 0  | Community Updates & New Issues | LG Electronics, Wonjae Park | TBD |
 | 1  | Generative AI Training and Distribution: Intellectual Property Rights in Light of the GEMA v. Suno, GEMA v. OpenAI, and Getty Images v. Stability AI Rulings | LG AI Research, Jeongwon Jo | TBD |
+| 2  | SCA Benchmark | SK Telecom, SK Telecom, Jang Haksung | TBD |
+|    | AOB | N/A | N/A |
