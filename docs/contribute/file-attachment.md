@@ -34,17 +34,17 @@
 
 ## 파일 첨부 (소용량 파일)
 
-소용량 파일(이미지 등)은 첨부할 `_index.md`가 위치한 디렉토리(예: `/content/ko/meeting/6th`) 내에 위치시키세요.
+이미지처럼 작은 파일은 첨부할 `_index.md`가 위치한 디렉토리(예: `content/ko/meeting/2026/31st`) 내에 위치시키세요. PDF, PPTX 같은 발표자료는 크기와 관계없이 위의 GitHub Releases 규칙을 따릅니다.
 
-그리고, `_index.md`에서 아래 예와 같이 첨부파일 다운로드 링크를 추가하면 됩니다.
+그리고, `_index.md`에서 아래 예와 같이 파일 링크를 추가하면 됩니다.
 
 ```markdown
-* [OpenChainKWG_6th_20200616.pdf](OpenChainKWG_6th_20200616.pdf)
+* [group-discussion-topics.png](group-discussion-topics.png)
 ```
 
 ## 이미지 보여주기
 
-먼저 이미지 파일을 이미지를 보여줄 `_index.md`가 위치한 디렉토리(예: `/content/ko/meeting/6th`) 내에 위치시키세요.
+먼저 이미지 파일을 이미지를 보여줄 `_index.md`가 위치한 디렉토리(예: `content/ko/meeting/2026/31st`) 내에 위치시키세요.
 
 이미지 파일은 주로 다음 세가지 방식으로 보여줄 수 있습니다.
 

@@ -12,7 +12,7 @@ Windows, Linux, macOS 모두 가능합니다.
 
 다음 안내에 따라 로컬 PC에 OpenChain KWG 웹사이트의 소스 코드를 다운로드합니다. : [Git Workflow](../workflow/git-workflow.md)
 
-이 중 [Step 4](../workflow/git-workflow.md#step-4-개발용-branch-생성)까지 수행하면 됩니다.
+이 중 [Step 4](../workflow/git-workflow.md#step-4-작업용-branch-생성)까지 수행하면 됩니다.
 
 ## 3. 의존성 설치
 

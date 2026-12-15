@@ -48,13 +48,22 @@ $ git checkout master
 $ git rebase upstream/master
 ```
 
-## Step 4. 개발용 Branch 생성
+## Step 4. 작업용 Branch 생성
 
-개발용 Branch를 생성합니다.
+최신 master에서 작업 내용을 나타내는 이름으로 Branch를 생성합니다. 작업 하나에 Branch 하나를 씁니다.
 
 ```bash
-$ git checkout -b develop
+$ git checkout -b meeting/33rd
 ```
+
+Branch 이름은 다음 규칙을 따릅니다.
+
+| 작업 | Branch 이름 예시 |
+|---|---|
+| 미팅 페이지 추가·수정 | `meeting/33rd` |
+| 미팅 발표자료 링크 | `slides/33rd` |
+| 블로그 글 | `blog/sbom-intro` |
+| 그 밖의 수정 | `fix/member-logo` |
 
 ## Step 5. Commit
 
@@ -67,21 +76,23 @@ $ git commit
 
 ## Step 6. Push
 
-생성한 commit을 origin의 develop branch에 push합니다.
+생성한 commit을 fork한 repository(origin)의 같은 이름 Branch에 push합니다.
 
 ```bash
-$ git push -f origin develop
+$ git push origin meeting/33rd
 ```
 
 ## Step 7. Create a Pull Request
 
-GitHub 사이트로 가서 Pull Request를 생성합니다. 이때 Upstream repository의 develop branch로 Create Pull Request하여 수정사항을 제출합니다.
+GitHub 사이트로 가서 Pull Request를 생성합니다. 이때 Upstream repository(OpenChain-Project/OpenChain-KWG)의 `master` branch를 대상으로 Create Pull Request하여 수정사항을 제출합니다.
+
+Pull Request를 만들면 빌드 검사와 REUSE 검사가 자동으로 실행됩니다. 관리자가 Review 후 Merge하면 웹사이트에 자동으로 배포됩니다.
 
 ---
 
 ## 소스 코드 다운로드
 
-OpenChain KWG 웹사이트의 소스 코드는 위의 [Git Workflow](#git-workflow)의 [Step 1](#step-1-fork)부터 [Step 4](#step-4-개발용-branch-생성)까지 수행하여 다운로드 하세요.
+OpenChain KWG 웹사이트의 소스 코드는 위의 [Git Workflow](#git-workflow)의 [Step 1](#step-1-fork)부터 [Step 4](#step-4-작업용-branch-생성)까지 수행하여 다운로드 하세요.
 
 ## 수정 사항 제출 (Pull Request)
 

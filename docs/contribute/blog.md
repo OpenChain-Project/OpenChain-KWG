@@ -11,23 +11,23 @@ OpenChain KWG 웹사이트 > 메뉴 > **Blog** 에는 OpenChain 뉴스 및 Tech 
 [blog](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/blog) 내용에 대한 코드는 다음 디렉토리에 위치합니다.
 
 ```
-$ cd content/ko/blog/
-$ ls
-_index.md  2020  2021  sample
+$ ls content/ko/blog/
+_index.md  2020  2021  2022  2023  2024  2025  2026  news  sample
 ```
 
-여기에는 하나의 `_index.md` 파일과 연도별 디렉토리가 있습니다.
+연도별 디렉토리에 블로그 글이 있고, `news`에는 언론 보도 인용을, `sample`에는 글 작성용 예시를 둡니다.
 
 ## Blog 작성하기
 
-작성일에 해당하는 연도 디렉토리(예: `/2021`) 하위에 작성할 블로그를 위한 디렉토리를 생성합니다. 쉽게하려면 `/sample/sample-post` 디렉토리를 복사해서 사용하세요.
+작성일에 해당하는 연도 디렉토리 아래에 `YYYYMMDD_주제` 형식으로 디렉토리를 만듭니다. `sample/sample-post` 디렉토리를 복사해서 시작하면 쉽습니다.
 
 ```bash
-$ cd blog/2021/
-$ cp -R ../sample/sample-post/ ./2021-01-15-title
+$ cp -R content/ko/blog/sample/sample-post content/ko/blog/2026/20261215_sbom-intro
 ```
 
-생성한 디렉토리 내에는 기본적으로 `index.md` 파일이 있어야 합니다. 그리고, 블로그 작성에 필요한 이미지 파일 등을 위치시킵니다.
+생성한 디렉토리에는 `index.md` 파일이 있어야 하고, 글에 쓰는 이미지 파일도 같은 디렉토리에 둡니다.
+
+헤더 영역의 `slug`에는 글 주소로 쓸 짧은 영문 이름(예: `sbom-intro`)을 적습니다. 국문과 영문 글에 같은 `slug`를 쓰면 두 글의 주소가 언어 경로만 다르게 맞춰집니다.
 
 `index.md` 파일은 Markdown 형태이며 상단의 헤더 영역과 본문 영역으로 구분됩니다.
 
