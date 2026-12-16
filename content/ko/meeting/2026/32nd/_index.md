@@ -58,6 +58,10 @@ draft: false
   <img src="../../../images/content/about/logo/hd_autoever.svg" alt="현대오토에버">
 </div>
 
+## Album
+
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/198570149@N05/albums/72177720337579929" title="[2026 December] OpenChain Korea Work Group in Hyundai AutoEver"><img src="https://live.staticflickr.com/65535/55711240241_97ce29fc54_b.jpg" width="1024" height="768" alt="[2026 December] OpenChain Korea Work Group in Hyundai AutoEver"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
 ## 아젠다
 
 <div class="kwg-conf-timeline">
@@ -194,7 +198,3 @@ draft: false
 4. 위 표의 링크 URL을 복사한 URL로 교체
 -->
 
-<!--
-미팅 후 Flickr 앨범이 생성되면 아래 embed 코드를 교체하세요.
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/198570149@N05/albums/ALBUM_ID" title="ALBUM_TITLE"><img src="THUMBNAIL_URL" width="1024" height="768" alt="ALBUM_TITLE"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
--->
