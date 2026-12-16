@@ -58,10 +58,6 @@ draft: false
   <img src="../../../../images/content/about/logo/hd_autoever.svg" alt="Hyundai AutoEver">
 </div>
 
-## Album
-
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/198570149@N05/albums/72177720337579929" title="[2026 December] OpenChain Korea Work Group in Hyundai AutoEver"><img src="https://live.staticflickr.com/65535/55711240241_97ce29fc54_b.jpg" width="1024" height="768" alt="[2026 December] OpenChain Korea Work Group in Hyundai AutoEver"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
-
 ## Agenda
 
 <div class="kwg-conf-timeline">
@@ -198,3 +194,6 @@ Slide upload instructions:
 4. Replace the link URL in the table above with the copied URL
 -->
 
+## Album
+
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/198570149@N05/albums/72177720337579929" title="[2026 December] OpenChain Korea Work Group in Hyundai AutoEver"><img src="https://live.staticflickr.com/65535/55711240241_97ce29fc54_b.jpg" width="1024" height="768" alt="[2026 December] OpenChain Korea Work Group in Hyundai AutoEver"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
