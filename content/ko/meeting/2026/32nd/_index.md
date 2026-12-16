@@ -85,6 +85,7 @@ draft: false
       <div class="kwg-conf-tl__title">Session 1. 개발환경 &amp; 오픈소스</div>
       <div class="kwg-conf-tl__by">이지현 책임 · 현대오토에버</div>
       <p class="kwg-conf-tl__desc">개발 단계의 오픈소스 점검 환경을 개선하면서 얻은 고민을 공유합니다.</p>
+      <a class="kwg-conf-tl__slide" href="https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2026/32nd-session1-dev-environment.pdf" target="_blank" rel="noopener">발표자료 (PDF)</a>
     </div>
   </div>
   <div class="kwg-conf-tl kwg-conf-tl--session">
