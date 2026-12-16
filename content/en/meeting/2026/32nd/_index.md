@@ -85,6 +85,7 @@ draft: false
       <div class="kwg-conf-tl__title">Session 1. Development Environment &amp; Open Source</div>
       <div class="kwg-conf-tl__by">Jihyun Lee, Senior Manager · Hyundai AutoEver</div>
       <p class="kwg-conf-tl__desc">Shares the challenges encountered while improving the open source check environment at the development stage.</p>
+      <a class="kwg-conf-tl__slide" href="https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2026/32nd-session1-dev-environment.pdf" target="_blank" rel="noopener">Slides (PDF)</a>
     </div>
   </div>
   <div class="kwg-conf-tl kwg-conf-tl--session">
