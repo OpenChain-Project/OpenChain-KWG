@@ -20,6 +20,7 @@ description: Tooling & Legal Subgroup 30th Meeting
 * Hyundai Mobis
 * Kakao
 * LG AI Research
+* LG Electronics
 * Samsung Electronics
 * Alex Patent
 * SK Telecom

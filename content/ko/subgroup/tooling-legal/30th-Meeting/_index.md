@@ -17,6 +17,7 @@ description: Tooling & Legal Subgroup 30th Meeting
 ## Attendees
 * ETRI
 * LG AI연구원
+* LG 전자
 * SK Telecom
 * 알렉스국제특허법률사무소
 * 삼성전자
