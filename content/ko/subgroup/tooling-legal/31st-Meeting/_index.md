@@ -26,3 +26,4 @@ description: Tooling & Legal Subgroup 31st Meeting
 | 0  | Community Updates & New Issues | LG전자, 박원재 | TBD |
 | 1  | 생성형AI 학습•배포와 지적재산권 - GEMA v. Suno, GEMA v. OpenAI, Getty Images v. Stability AI 판결을 중심으로 | LG AI연구원, 조정원 | TBD |
 | 2  | SCA Benchmark | SK Telecom, 장학성 | TBD |
+|    | AOB | N/A | N/A |
