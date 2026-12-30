@@ -2,6 +2,7 @@
 title: "32차 정기 미팅"
 linkTitle: "32차 · 2026.12 현대오토에버"
 weight: 32
+meeting_date: "2026-12-08"
 type: meeting
 layout: landing
 categories: ["meeting"]

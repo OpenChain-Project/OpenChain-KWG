@@ -2,6 +2,8 @@
 title: "{{ path.Base .File.Dir }} Meeting"
 date: {{ .Date }}
 weight: {{ replaceRE "[^0-9]" "" (path.Base .File.Dir) }}
+# 모임 날짜. 이 날이 지나면 홈과 Meeting 목록의 문구가 "지난 정기 미팅"으로 바뀐다
+meeting_date: "YYYY-MM-DD"
 type: docs
 categories: ["meeting"]
 tags: [""]

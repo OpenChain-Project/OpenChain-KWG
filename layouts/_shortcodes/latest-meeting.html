@@ -1,5 +1,5 @@
 {{- /*
-  다음(최신) 정기 미팅 바로가기 카드. /meeting/ 목록 페이지 맨 위에 쓴다.
+  최신 정기 미팅 바로가기 카드. meeting_date 가 지나면 "지난 정기 미팅"으로 바뀐다. /meeting/ 목록 페이지 맨 위에 쓴다.
   각 미팅 _index.md의 weight(=회차 번호, 예: 31th → weight: 31)로 최신 회차를 찾는다.
   새 회차가 생겨도 이 페이지를 손으로 고칠 필요가 없다.
 */ -}}
@@ -20,10 +20,12 @@
 {{- end -}}
 
 {{- with $latest }}
-<a class="kwg-latest-meeting" href="{{ .RelPermalink }}">
-  <span class="kwg-latest-meeting__eyebrow">{{ if $ko }}다음 정기 미팅{{ else }}Upcoming meeting{{ end }}</span>
+{{- $date := .Params.meeting_date }}
+<a class="kwg-latest-meeting"{{ with $date }} data-meeting-date="{{ . }}"{{ end }} href="{{ .RelPermalink }}">
+  <span class="kwg-latest-meeting__eyebrow">{{ partial "meeting-when.html" (dict "date" $date "upcoming" (cond $ko "다음 정기 미팅" "Upcoming meeting") "past" (cond $ko "지난 정기 미팅" "Latest meeting")) }}</span>
   <span class="kwg-latest-meeting__title">{{ .LinkTitle | default .Title }}</span>
   {{ with .Params.description }}<span class="kwg-latest-meeting__desc">{{ . }}</span>{{ end }}
   <span class="kwg-latest-meeting__cta">{{ if $ko }}자세히 보기{{ else }}View details{{ end }} {{ partial "icon-arrow.html" . }}</span>
 </a>
+{{ partial "meeting-when-script.html" . }}
 {{- end }}

@@ -1,6 +1,6 @@
 {{/*
   OpenChain-KWG 커스텀 홈 랜딩. Docsy baseof("main" 블록) 상속.
-  순서: 히어로(단체사진 배경) → 다음 정기 미팅 → 가이드 → 최근 글 → 참여 기업 로고 → 함께하기.
+  순서: 히어로(단체사진 배경) → 최신 정기 미팅 → 가이드 → 최근 글 → 참여 기업 로고 → 함께하기.
   히어로 아래는 흰 바탕에 제목과 한 줄 설명만 두는 목록형으로 구성한다(카드·탭 없음).
   스타일은 assets/scss/_styles_project.scss(.kwg-*).
 */}}
@@ -97,18 +97,19 @@
     </div>
   </section>
 
-  {{/* 2. 다음 정기 미팅. 세션 목록은 미팅 본문의 프로그램 표(layouts/meeting 홍보형 레이아웃)에서
+  {{/* 2. 최신 정기 미팅. meeting_date 가 지나면 지난 모임 문구로 바뀐다. 세션 목록은 미팅 본문의 프로그램 표(layouts/meeting 홍보형 레이아웃)에서
        "Session N. 제목" 형식의 .kwg-conf-tl__title 만 뽑아 쓴다. 본문에 없으면 목록만 생략한다. */}}
   {{ with $latest }}
   {{ $sessions := findRESubmatch `kwg-conf-tl__title">\s*Session\s+(\d+)\.\s*([^<]+?)\s*<` .Content }}
+  {{ $date := .Params.meeting_date }}
   <div class="kwg-glow">
-  <section class="kwg-meeting">
+  <section class="kwg-meeting"{{ with $date }} data-meeting-date="{{ . }}"{{ end }}>
     <div class="kwg-meeting__info">
-      <span class="kwg-eyebrow">{{ if $ko }}다음 정기 미팅{{ else }}Upcoming meeting{{ end }}</span>
+      <span class="kwg-eyebrow">{{ partial "meeting-when.html" (dict "date" $date "upcoming" (cond $ko "다음 정기 미팅" "Upcoming meeting") "past" (cond $ko "지난 정기 미팅" "Latest meeting")) }}</span>
       <h2 class="kwg-meeting__title">{{ if $ko }}{{ printf "%d차 정기 미팅" $latestWeight }}{{ else }}{{ .Title }}{{ end }}</h2>
       {{ with .Params.description }}<p class="kwg-meeting__when">{{ . }}</p>{{ end }}
-      <p class="kwg-muted">{{ if $ko }}참가 신청은 메일링 리스트로 안내합니다.{{ else }}Registration is announced on the mailing list.{{ end }}</p>
-      <a class="kwg-link" href="{{ .RelPermalink }}">{{ if $ko }}프로그램 전체 보기{{ else }}Full program{{ end }}</a>
+      <p class="kwg-muted">{{ partial "meeting-when.html" (dict "date" $date "upcoming" (cond $ko "참가 신청은 메일링 리스트로 안내합니다." "Registration is announced on the mailing list.") "past" (cond $ko "다음 모임 일정은 메일링 리스트로 안내합니다." "The next meeting is announced on the mailing list.")) }}</p>
+      <a class="kwg-link" href="{{ .RelPermalink }}">{{ partial "meeting-when.html" (dict "date" $date "upcoming" (cond $ko "프로그램 전체 보기" "Full program") "past" (cond $ko "발표자료와 사진 보기" "Slides and photos")) }}</a>
     </div>
     {{ with $sessions }}
     <ul class="kwg-meeting__sessions">
@@ -119,6 +120,7 @@
     {{ end }}
   </section>
   </div>
+  {{ partial "meeting-when-script.html" . }}
   {{ end }}
 
   {{/* 3. 가이드: 국제표준 / 실무와 분야별 두 묶음의 목록 */}}

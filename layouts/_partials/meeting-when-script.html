@@ -1,0 +1,12 @@
+{{- /* data-meeting-date 안의 문구를 한국 날짜 기준으로 모임 전/후에 맞춘다. */ -}}
+<script>
+(function () {
+  var today = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+  document.querySelectorAll('[data-meeting-date]').forEach(function (box) {
+    var past = today > box.getAttribute('data-meeting-date');
+    box.querySelectorAll('[data-when]').forEach(function (el) {
+      el.hidden = (el.getAttribute('data-when') === 'past') !== past;
+    });
+  });
+})();
+</script>

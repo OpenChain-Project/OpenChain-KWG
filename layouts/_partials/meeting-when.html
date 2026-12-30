@@ -1,0 +1,7 @@
+{{- /*
+  모임 전과 후에 다른 문구를 보여준다. 인자: dict "date" "YYYY-MM-DD" "upcoming" 문구 "past" 문구
+  빌드 시점의 날짜로 먼저 고르고, 열람 시점에는 meeting-when-script.html 이 다시 맞춘다.
+  (배포가 없어도 모임 다음 날부터 문구가 바뀐다.) date 가 없으면 예정된 모임으로 본다.
+*/ -}}
+{{- $past := and .date (gt ((now.UTC.Add (duration "hour" 9)).Format "2006-01-02") .date) -}}
+<span data-when="upcoming"{{ if $past }} hidden{{ end }}>{{ .upcoming }}</span><span data-when="past"{{ if not $past }} hidden{{ end }}>{{ .past }}</span>
