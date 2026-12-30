@@ -1,10 +1,8 @@
 ---
-title: "운영위원 변경 이력"
-linkTitle: "변경 이력"
+title: "역대 운영위원"
+linkTitle: "역대 운영위원"
 weight: 5
 type: docs
-description: >
-  운영위원 구성을 가계도 형태로 표시
 ---
 
-![운영위원 변경 이력](./lineage.png)
+{{< steering-timeline >}}

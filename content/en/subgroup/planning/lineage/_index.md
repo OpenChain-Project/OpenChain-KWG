@@ -1,10 +1,8 @@
 ---
-title: "Steering Committee lineage"
-linkTitle: "Lineage"
+title: "Steering Committee History"
+linkTitle: "History"
 weight: 5
 type: docs
-description: >
-  Steering Committee membership shown as a lineage.
 ---
 
-![Steering Committee lineage](./lineage.png)
+{{< steering-timeline >}}
