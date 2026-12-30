@@ -1,10 +1,19 @@
 ---
-title: "Conformance Group"
-weight: 3
+title: "Conformance Group(미운영)"
+weight: 98
 type: docs
 description: >
   ISO/IEC 5230과 ISO/IEC 18974를 준수하기 위한 방법을 연구합니다. 
+# 활동을 쉬는 그룹: 사이드바와 서브그룹 목록에서 빼고 subgroup/_index.md 에 링크만 둔다
+toc_hide: true
+hide_summary: true
 ---
+
+{{% alert title="안내" %}}
+
+Conformance Group은 현재 활동을 쉬고 있습니다. 그룹을 다시 이끌어 주실 분은 운영위원회([korea-sg-planning@lists.openchainproject.org](mailto:korea-sg-planning@lists.openchainproject.org))로 연락해 주세요.
+
+{{% /alert %}}
 
 ## 목적
 
@@ -14,18 +23,4 @@ OpenChain Project는 오픈소스 라이선스 컴플라이언스 표준인 ISO/
 
 Conformance Group은 기업이 이러한 ISO/IEC 5230 및 ISO/IEC 18974 Conformant 프로그램을 구축하기 위해 수행해야 하는 활동 및 Best Practice를 연구하고 공유하기 위한 그룹입니다. 
 
-ISO/IEC 5230 또는 ISO/IEC 18974 Conformant 프로그램을 구축하고자 하는 기업의 담당자는 Conformance Group으로 연락주세요!
-
-## 가입 문의
-
-Conformance Group은 ISO/IEC 5230 또는 ISO/IEC 18974 Conformant 프로그램 구축에 관심이 있는 누구든지 가입할 수 있습니다. 그룹 Lead(장학성, haksung@sk.com)에게 메일로 가입 신청해 주세요. 
-
-## 메일링리스트
-
-Conformance Group은 메일링리스트를 통해 소통합니다. 아래 메일로 Conformance Group의 모든 멤버에게 문의/요청 메일을 보낼 수 있습니다. 
-
-* korea-sg-conformance@lists.openchainproject.org
-
-## 모임
-
-Conformance Group은 논의가 필요한 시점에 비정기적으로 모임을 갖습니다. 모임 결과는 아래 내용을 참고하세요. 
+## 지난 모임
