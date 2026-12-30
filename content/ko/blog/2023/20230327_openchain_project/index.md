@@ -55,7 +55,7 @@ OpenChain Project에는 [다수의 Work Group](https://www.openchainproject.org/
 
 ### Self-Certification
 
-OpenChain Project에서는 [Self-Certification](https://github.com/OpenChain-Project/Reference-Material/tree/master/Self-Certification)을 위한 Checklist도 제공하는데요. 기업은 Checklist 항목을 하나하나 준수해 가면서 기업의 오픈소스 관리 수준을 높일 수 있습니다. 
+OpenChain Project에서는 [Self-Certification](https://github.com/OpenChain-Project/Reference-Material/tree/master/OpenChain-Standards-Self-Certification)을 위한 Checklist도 제공하는데요. 기업은 Checklist 항목을 하나하나 준수해 가면서 기업의 오픈소스 관리 수준을 높일 수 있습니다. 
 
 ![Untitled](Untitled_5.png)
 

@@ -88,5 +88,5 @@ Approval date: YYYY-MM-DD
 
 ## 5. References
 
-- ISO/IEC 5230 self-certification: [https://certification.openchainproject.org/](https://certification.openchainproject.org/)
+- ISO/IEC 5230 self-certification: [ISO/IEC 5230 Self-Certification Checklist](https://github.com/OpenChain-Project/Reference-Material/blob/master/OpenChain-Standards-Self-Certification/Checklist/ISO-IEC-5230/en/iso-5230-2020-Self-Certification-Checklist.md)
 - Full clause checklist: [ISO/IEC 5230 Conformance Guide](../../)

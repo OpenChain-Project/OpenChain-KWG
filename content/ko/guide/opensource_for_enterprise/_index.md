@@ -73,7 +73,7 @@ KWG 커뮤니티 활동에서 공개한 [Trusted OSS](../trustedoss/)를 참고�
 ### OpenChain 인증을 준비하는 경우
 
 아래 "입증자료 커버리지" 표를 체크리스트로 활용하세요.
-50개 항목이 모두 충족되면 [OpenChain 자가 인증](https://certification.openchainproject.org/)을 진행할 수 있습니다.
+50개 항목이 모두 충족되면 [OpenChain 자가 인증](https://openchainproject.org/get-started/conformance)을 진행할 수 있습니다.
 
 ### ISO/IEC 5230 취득 후 ISO/IEC 18974를 추가 준비하는 경우
 

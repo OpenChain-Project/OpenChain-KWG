@@ -118,5 +118,5 @@ ISO/IEC 5230 인증은 한 번 취득으로 영구히 유효하지 않다. 규�
 ## 5. 참고
 
 - OpenChain 규격 최신 버전 확인: [https://www.openchainproject.org/license-compliance](https://www.openchainproject.org/license-compliance)
-- 자가 인증 갱신: [https://certification.openchainproject.org/](https://certification.openchainproject.org/)
+- 자가 인증 갱신: [ISO/IEC 5230 자체 인증 체크리스트](https://github.com/OpenChain-Project/Reference-Material/blob/master/OpenChain-Standards-Self-Certification/Checklist/ISO-IEC-5230/ko/iso-5230-2020-Self-Certification-Checklist.md)
 - §3.6.1 적합성: [이전 조항 바로가기](../1-conformance/)

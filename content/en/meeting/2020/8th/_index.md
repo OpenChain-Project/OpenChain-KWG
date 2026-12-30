@@ -81,7 +81,7 @@ _<center> < designed by [@soimkim](https://github.com/soimkim) > </center>_
   - Scheduled to be published on 12/14 (Mon)
   - Promotion scheduled for Japanese and Korean companies on the same day
   - Authentication method
-    1. Self Certification: https://certification.openchainproject.org/
+    1. Self Certification: https://openchainproject.org/get-started/conformance
     2. Independent Assessment: Certification through certification bodies designated in each country
     3. Third-Party Certification: Certification through OpenChain partners such as PWC, TUV SUD, etc. (OpenChain official certificate issuance)
 #### Self-Certification Support Language

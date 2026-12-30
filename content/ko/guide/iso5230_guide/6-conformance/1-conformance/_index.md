@@ -120,7 +120,7 @@ OpenChain 프로젝트가 제공하는 온라인 체크리스트를 작성하여
 비용이 없으며 즉시 시작할 수 있어 **처음 인증을 준비하는 기업에 권장**한다.
 자가 인증만으로도 많은 공급망 파트너가 요구하는 준수 수준을 충족할 수 있다.
 
-- 체크리스트: [https://certification.openchainproject.org/](https://certification.openchainproject.org/)
+- 체크리스트: [ISO/IEC 5230 자체 인증 체크리스트](https://github.com/OpenChain-Project/Reference-Material/blob/master/OpenChain-Standards-Self-Certification/Checklist/ISO-IEC-5230/ko/iso-5230-2020-Self-Certification-Checklist.md)
 - 완료 후 OpenChain 웹사이트에 준수 기업으로 등재 가능
 
 ### 독립 평가 (Independent Assessment)
@@ -128,7 +128,7 @@ OpenChain 프로젝트가 제공하는 온라인 체크리스트를 작성하여
 외부 전문가 또는 컨설팅 기관이 오픈소스 프로그램을 평가한다.
 자가 인증보다 신뢰도가 높으며, 고객·파트너에게 객관적인 준수 수준을 입증할 때 활용한다.
 
-- 파트너 목록: [Open Compliance Directory](https://www.openchainproject.org/find-a-partner)
+- 파트너 목록: [Open Compliance Directory](https://openchainproject.org/partners)
 
 ### 제3자 인증 (Third-party Certification)
 
@@ -144,5 +144,5 @@ OpenChain이 공인한 인증 기관이 심사하여 공식 인증서를 발급�
 
 ## 6. 참고
 
-- ISO/IEC 5230 자가 인증: [https://certification.openchainproject.org/](https://certification.openchainproject.org/)
+- ISO/IEC 5230 자가 인증: [ISO/IEC 5230 자체 인증 체크리스트](https://github.com/OpenChain-Project/Reference-Material/blob/master/OpenChain-Standards-Self-Certification/Checklist/ISO-IEC-5230/ko/iso-5230-2020-Self-Certification-Checklist.md)
 - 전체 조항 체크리스트: [ISO/IEC 5230 준수 가이드](../../)

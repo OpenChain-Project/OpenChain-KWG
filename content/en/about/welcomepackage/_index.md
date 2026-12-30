@@ -30,7 +30,7 @@ KWG has achieved the following major accomplishments and milestones since its es
 1. **Regular Meetings**: [Regular meetings](https://korea-wg.openchainproject.org/meeting/) are held quarterly, and offline meetings have resumed after three years following the COVID-19 pandemic.
 2. **Strengthened Inter-company Cooperation**: Open source representatives from major companies such as LG Electronics, SK Telecom, Kakao, Hyundai Motor Company, and Samsung Electronics have participated and strengthened cooperation.
 3. **Development of Open Source Management Guide**: Developed and shared a detailed [guide](https://korea-wg.openchainproject.org/guide/opensource_for_enterprise/) for companies to effectively manage open source.
-4. **Community Expansion**: Currently, about 70 members are actively participating, and through continuous community activities for 5-6 years, they have achieved a high level of expertise.
+4. **Community Expansion**: As of September 2026, about 190 members are participating, and through continuous community activities since 2019, they have achieved a high level of expertise.
 5. **Online Platform Construction**: Shared documents and materials through [GitHub](https://github.com/OpenChain-KWG) and activated communication between members through Discord channels.
 
 Through these activities, KWG plays an important role in raising the level of open source management in Korean companies and contributing to the global open source ecosystem. We will continue to support more companies to effectively utilize and manage open source through ongoing cooperation and knowledge sharing.
@@ -46,9 +46,9 @@ OpenChain Korea Work Group (KWG) holds regular meetings where companies interest
 1. **Frequency**: KWG holds [regular meetings](https://korea-wg.openchainproject.org/meeting/) quarterly, i.e., four meetings per year.
 2. **Schedule Notification**: The specific date and location of the next meeting are announced through the KWG website and mailing list.
 3. **Recent Meetings**:
-   - [21st Meeting](https://korea-wg.openchainproject.org/meeting/21st/): March 26, 2024 (Tue) / Kakao Pangyo Agit
-   - [22nd Meeting](https://korea-wg.openchainproject.org/meeting/22nd/): June 20, 2024 (Thu) / CJ Talent Training Center
-   - [23rd Meeting](https://korea-wg.openchainproject.org/meeting/23rd/): September 10, 2024 (Tue) / ETRI Seoul Office
+   - [30th Meeting](https://korea-wg.openchainproject.org/en/meeting/2026/30th/): June 9, 2026 (Tue) / KakaoBank
+   - [31st Meeting](https://korea-wg.openchainproject.org/en/meeting/2026/31st/): September 8, 2026 (Tue) / CJ
+   - [32nd Meeting](https://korea-wg.openchainproject.org/en/meeting/2026/32nd/): December 8, 2026 (Tue) / Hyundai AutoEver
 
 #### How to Participate
 
@@ -228,10 +228,11 @@ OpenChain Korea Work Group (KWG) provides various resources and learning materia
 The KWG website ([https://korea-wg.openchainproject.org/](https://korea-wg.openchainproject.org/)) consists of the following main sections:
 
 1. [About](https://korea-wg.openchainproject.org/about/): You can find an introduction to KWG, how to join, and a list of members.
-2. [Meeting](https://korea-wg.openchainproject.org/meeting/): Provides regular meeting schedules and presentation materials from past meetings.
-3. [Resource](https://korea-wg.openchainproject.org/resource/): Introduces various documents and tools needed for open source management.
-4. [Blog](https://korea-wg.openchainproject.org/blog/): A space where KWG members share their experiences and insights related to open source.
-5. [Subgroup](https://korea-wg.openchainproject.org/subgroup/): Provides information on small group activities that deal with specific topics in depth.
+2. [Guide](https://korea-wg.openchainproject.org/en/guide/): Provides guides, templates, and tools for conforming to international standards and managing open source.
+3. [Meeting](https://korea-wg.openchainproject.org/meeting/): Provides regular meeting schedules and presentation materials from past meetings.
+4. [Resource](https://korea-wg.openchainproject.org/resource/): Introduces various documents and tools needed for open source management.
+5. [Blog](https://korea-wg.openchainproject.org/blog/): A space where KWG members share their experiences and insights related to open source.
+6. [Subgroup](https://korea-wg.openchainproject.org/subgroup/): Provides information on small group activities that deal with specific topics in depth.
 
 Here's the English translation of the provided content, maintaining the markdown format and links:
 
@@ -244,7 +245,7 @@ The "[Enterprise Open Source Management Guide](https://korea-wg.openchainproject
 3. Process Construction: Use the "[Process](https://korea-wg.openchainproject.org/guide/opensource_for_enterprise/3-process/)" part to design a process that fits your company's development environment.
 4. Tool Selection: Choose tools suitable for your company among the various tools introduced in the "[Tools](https://korea-wg.openchainproject.org/guide/opensource_for_enterprise/4-tool/)" section.
 5. Developing Education Programs: Refer to the "[Education](https://korea-wg.openchainproject.org/guide/opensource_for_enterprise/5-training/)" part to develop education programs for employees.
-6. Compliance Declaration: Check your company's compliance level through the "[Compliance](https://korea-wg.openchainproject.org/guide/opensource_for_enterprise/5-training/)" section, and declare that you are complying.
+6. Compliance Declaration: Check your company's compliance level through the "[Conformance Declaration](https://korea-wg.openchainproject.org/en/guide/opensource_for_enterprise/6-conforming/)" section, and declare that you are complying.
 
 ### List of Recommended External Resources and Learning Materials
 
@@ -374,11 +375,9 @@ In August 2024, the existing [Tooling Subgroup](https://korea-wg.openchainprojec
 
 The [Conformance Subgroup](https://korea-wg.openchainproject.org/subgroup/conformance/) studied how to comply with the OpenChain standards and is currently inactive.
 
-The OpenChain Project provides an [online self-certification method](https://certification.openchainproject.org/) for companies to self-check if they meet ISO/IEC 5230.
+The OpenChain Project provides [self-certification checklists and procedures](https://openchainproject.org/get-started/conformance) for companies to check for themselves whether they meet ISO/IEC 5230 and ISO/IEC 18974.
 
-Through self-certification, companies can determine what areas are lacking and what additional activities are needed. If a company with a well-established open source compliance system can answer Yes to all items in the ISO/IEC 5230 self-certification questionnaire, they can submit this result on the website (Conforming Submission). Then, they will be recognized as an ISO/IEC 5230 compliant (Conformant) company and can register their company logo on the OpenChain project website in the list of companies with ISO/IEC 5230 compliant programs.
-
-The Conformance Group is a group for researching and sharing activities and Best Practices that companies should perform to build such an ISO/IEC 5230 Conformant program.
+Through self-certification, companies can determine what areas are lacking and what additional activities are needed. If a company can answer Yes to all items in the self-certification questionnaire, it can submit this result on the website (Conforming Submission). Then, it will be recognized as conformant with that standard and can register its company logo on the OpenChain project website in the list of companies with conformant programs.
 
 ### How to Participate in Subgroups
 
@@ -536,7 +535,7 @@ The OpenChain project provides international standards for effective management 
 2. [Independent assessment](https://endjin.com/blog/2023/01/what-is-openchain-and-why-is-it-useful-part-three-the-openchain-specification-explained): Receive independent assessment through OpenChain certified partners.
 3. [Third-party certification](https://en.wikipedia.org/wiki/ISO/IEC_5230): Obtain official certification through accredited certification bodies.
 
-For detailed methods of standard compliance, you can refer to the following [presentation materials](https://korea-wg.openchainproject.org/meeting/9th/OpenChain_Korea_20210311_howto.pptx) and video.
+For detailed methods of standard compliance, you can refer to the following [presentation materials](https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-legacy/OpenChain_Korea_20210311_howto.pptx) and video.
 
 {{< youtube id="ifauIfkRLT8" >}}
 

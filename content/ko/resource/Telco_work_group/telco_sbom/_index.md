@@ -9,7 +9,7 @@ description: >
 
 {{% pageinfo %}}
 
-본 안내서는 통신(Telco) 산업의 기업들이 ‘[OpenChain Telco SBOM 가이드](https://github.com/OpenChain-Project/Telco-WG/blob/main/OpenChain-Telco-SBOM-Guide_KR.md)’를 실제 업무에 성공적으로 적용할 수 있도록, 단계별 실행 계획과 주체별 활용 시나리오 등 구체적인 세부 사항을 제시합니다. 
+본 안내서는 통신(Telco) 산업의 기업들이 ‘[OpenChain Telco SBOM 가이드](https://github.com/OpenChain-Project/Telco-WG/blob/main/OpenChain-Telco-SBOM-Guide_1.1_KR.md)’를 실제 업무에 성공적으로 적용할 수 있도록, 단계별 실행 계획과 주체별 활용 시나리오 등 구체적인 세부 사항을 제시합니다. 
 
 이 안내서를 통해 조직의 SBOM 관리 체계를 효율적으로 구축하고, 나아가 소프트웨어 공급망 보안을 한층 더 강화할 수 있습니다.
 
@@ -82,7 +82,7 @@ Log4j 사태는 소프트웨어 구성요소에 대한 가시성 부족이 얼�
 ## 2장: OpenChain Telco SBOM 가이드란?
 
 * 영문(원본): [OpenChain Telco SBOM Guide 1.1](https://github.com/OpenChain-Project/Telco-WG/blob/main/OpenChain-Telco-SBOM-Guide_EN.md)
-* 국문: [OpenChain Telco SBOM 가이드 1.1](https://github.com/OpenChain-Project/Telco-WG/blob/main/OpenChain-Telco-SBOM-Guide_KR.md)
+* 국문: [OpenChain Telco SBOM 가이드 1.1](https://github.com/OpenChain-Project/Telco-WG/blob/main/OpenChain-Telco-SBOM-Guide_1.1_KR.md)
 
 ### 2.1. 가이드의 탄생 배경과 핵심 목적
 
@@ -696,7 +696,7 @@ Log4Shell 이후 2년이 지났지만 여전히 **38%의 애플리케이션이 �
 
 ### 부록 A: OpenChain Telco SBOM 가이드 전문 (국문본 링크)
 
-- 가이드 전문(국문 번역본) 다운로드 및 조회: [OpenChain-Telco-SBOM-Guide_KR.md](https://github.com/OpenChain-Project/Telco-WG/blob/main/OpenChain-Telco-SBOM-Guide_KR.md)
+- 가이드 전문(국문 번역본) 다운로드 및 조회: [OpenChain-Telco-SBOM-Guide_KR.md](https://github.com/OpenChain-Project/Telco-WG/blob/main/OpenChain-Telco-SBOM-Guide_1.1_KR.md)
     
 
 ### 부록 B: 주요 용어집 (Glossary)

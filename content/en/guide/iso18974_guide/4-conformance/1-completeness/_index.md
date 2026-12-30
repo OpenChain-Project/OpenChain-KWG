@@ -113,5 +113,5 @@ Approval date: YYYY-MM-DD
 ## 5. References
 
 - Corresponding ISO/IEC 5230 clause: [§3.6.1 Conformance](../../../iso5230_guide/6-conformance/1-conformance/)
-- ISO/IEC 18974 self-certification: [https://certification.openchainproject.org/](https://certification.openchainproject.org/)
+- ISO/IEC 18974 self-certification: [ISO/IEC 18974 Self-Certification Checklist](https://github.com/OpenChain-Project/Reference-Material/blob/master/OpenChain-Standards-Self-Certification/Checklist/ISO-IEC-18974/en/iso-18974-2023-Self-Certification-Checklist.md)
 - Full clause checklist: [ISO/IEC 18974 Conformance Guide](../../)

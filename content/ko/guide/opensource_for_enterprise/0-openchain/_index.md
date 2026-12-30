@@ -41,7 +41,7 @@ OpenChain Project의 설립 배경, OpenChain 규격이 ISO/IEC 5230, ISO/IEC 18
 OpenChain 프로젝트는 기업들이 오픈소스 컴플라이언스를 더욱 쉽게 달성 할 수 있도록 크게 다음 세 가지를 제공합니다. 
 
 1. [OpenChain 규격](https://www.openchainproject.org/get-started/conformance)
-2. [OpenChain 적합성 인증](https://certification.openchainproject.org/)
+2. [OpenChain 적합성 인증](https://openchainproject.org/conformance-submission)
 3. [문서 자료](https://www.openchainproject.org/resources)
 
 기업이 어떻게 이들을 활용할 수 있을지 하나씩 알아보겠습니다.
@@ -122,7 +122,7 @@ ISO/IEC 5230과 ISO/IEC 18974의 요구사항을 모두 준수한다면 이 표�
 자체 인증은 OpenChain 프로젝트에서 가장 권장하는 방법이며, 비용이 발생하지 않는다는 장점이 있습니다. OpenChain Project는 기업이 OpenChain 규격을 준수하는지 자체적으로 확인할 수 있도록 [ISO/IEC 5230 자체 인증 웹사이트](https://openchainproject.org/checklist-iso-5230-2020)를 제공합니다. 기업의 오픈소스 담당자는 이 웹사이트에 가입해 온라인 자체 인증을 시작할 수 있습니다. 자체 인증은 아래와 같이 Yes/No 질문에 답변하는 방식으로 진행됩니다.
 
 {{< imgproc question Fit "900x600" >}}
-<center>< 출처 : https://certification.openchainproject.org/></center>
+<center>< 출처 : OpenChain Project 자체 인증 웹사이트 ></center>
 {{< /imgproc >}}
 
 오픈소스 컴플라이언스 체계를 잘 구축하여 OpenChain 자체 인증의 모든 질문에 Yes로 대답할 수 있다면 이 결과를 웹사이트상에 제출할 수 있습니다(Conforming Submission). 그러면 [Linux Foundation](https://www.linuxfoundation.org/)의 검토 절차를 거친 후 ISO/IEC 5230 인증을 선언할 수 있게 됩니다. 일반적인 처리 흐름은 `(1) 체크리스트 작성 → (2) Conforming Submission 제출 → (3) Linux Foundation Review(영업일 기준 5-10일) → (4) Listing 등재`이며, 전 과정은 보통 1-2주 소요됩니다.
@@ -179,7 +179,7 @@ OpenChain 프로젝트는 자체 인증 방식을 권장합니다. 참고로, Op
 
 또한, 자세한 자체 인증 방법은 다음 슬라이드를 참고할 수 있습니다:
 
-* [OpenChain Korea 9th Meeting - How to Self Certify](https://korea-wg.openchainproject.org/meeting/9th/OpenChain_Korea_20210311_howto.pptx)
+* [OpenChain Korea 9th Meeting - How to Self Certify](https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-legacy/OpenChain_Korea_20210311_howto.pptx)
 
 
 

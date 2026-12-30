@@ -83,7 +83,7 @@ These shifts signal a fundamental need to innovate software supply chain securit
 ## Chapter 2: An Introduction to the OpenChain Telco SBOM Guide
 
 *   English (Original): [OpenChain Telco SBOM Guide 1.1](https://github.com/OpenChain-Project/Telco-WG/blob/main/OpenChain-Telco-SBOM-Guide_EN.md)
-*   Korean (한국어): [OpenChain Telco SBOM 가이드 1.1](https://github.com/OpenChain-Project/Telco-WG/blob/main/OpenChain-Telco-SBOM-Guide_KR.md)
+*   Korean (한국어): [OpenChain Telco SBOM 가이드 1.1](https://github.com/OpenChain-Project/Telco-WG/blob/main/OpenChain-Telco-SBOM-Guide_1.1_KR.md)
 
 ### 2.1. Background and Core Objectives
 
@@ -660,7 +660,7 @@ This guide is not about pursuing a grand, unattainable transformation. It is abo
 ### Appendix A: Full Text of the OpenChain Telco SBOM Guide
 
 *   Download the official guide (English): [OpenChain-Telco-SBOM-Guide_EN.md](https://github.com/OpenChain-Project/Telco-WG/blob/main/OpenChain-Telco-SBOM-Guide_EN.md)
-*   Download the official guide (Korean): [OpenChain-Telco-SBOM-Guide_KR.md](https://github.com/OpenChain-Project/Telco-WG/blob/main/OpenChain-Telco-SBOM-Guide_KR.md)
+*   Download the official guide (Korean): [OpenChain-Telco-SBOM-Guide_KR.md](https://github.com/OpenChain-Project/Telco-WG/blob/main/OpenChain-Telco-SBOM-Guide_1.1_KR.md)
 
 ### Appendix B: Glossary
 

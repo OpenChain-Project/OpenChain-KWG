@@ -124,7 +124,7 @@ aliases:
 ### 4. ISO/IEC 5230 인증 3가지 방법 (장학성, SK텔레콤)
 #### Self Certify
 - OpenChain 프로젝트에서 추천하는 방법, 웹사이트에서 무료로 제공하고 있고 대부분의 기업이 채택하고 있음
-- 링크: https://certification.openchainproject.org
+- 링크: https://openchainproject.org/get-started/conformance
 - 방법
   - 회원가입
   - 현수준 진단

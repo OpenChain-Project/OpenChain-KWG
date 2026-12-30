@@ -91,4 +91,4 @@ ISO/IEC 5230과 ISO/IEC 18974는 모두 OpenChain 프로젝트가 주도하는 �
 - [ISO/IEC 5230 준수 가이드](../../iso5230_guide/)
 - [ISO/IEC 18974 준수 가이드](../)
 - [기업 오픈소스 관리 가이드](../../../opensource_for_enterprise/)
-- [OpenChain 자가 인증](https://certification.openchainproject.org/)
+- [OpenChain 자가 인증](https://openchainproject.org/get-started/conformance)

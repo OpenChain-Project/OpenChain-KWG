@@ -81,7 +81,7 @@ _<center> < designed by [@soimkim](https://github.com/soimkim) > </center>_ -->
   - 12/14(월) publish 예정
   - 일본과 한국 기업이 같은 날에 OpenChain 2.1 Announce 예정
   - 인증 방식
-    1. Self Certification : https://certification.openchainproject.org/ 
+    1. Self Certification : https://openchainproject.org/get-started/conformance 
     2. Independent Assessment : 각 국가에 지정된 인증 기관 통해 인증
     3. Third-Party Certification : PWC, TUV SUD등 OpenChain partner를 통한 인증 (OpenChain 공식 인증서 발급)
 #### Self-Certification 지원 언어

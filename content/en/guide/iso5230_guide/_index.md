@@ -100,7 +100,7 @@ There are three ways to officially recognize conformance with ISO/IEC 5230.
 Complete an online checklist provided by the OpenChain Project to self-declare conformance.
 There is no cost and it can be started immediately.
 
-- Checklist: [https://certification.openchainproject.org/](https://certification.openchainproject.org/)
+- Checklist: [ISO/IEC 5230 Self-Certification Checklist](https://github.com/OpenChain-Project/Reference-Material/blob/master/OpenChain-Standards-Self-Certification/Checklist/ISO-IEC-5230/en/iso-5230-2020-Self-Certification-Checklist.md)
 - Suitable for: First-time certification preparation or internal assessment
 
 ---
@@ -110,7 +110,7 @@ There is no cost and it can be started immediately.
 An external expert or consulting organization evaluates the open source program. This is more
 credible than self-certification and is used to demonstrate compliance levels to supply chain partners.
 
-- Partner list: [Open Compliance Directory](https://www.openchainproject.org/find-a-partner)
+- Partner list: [Open Compliance Directory](https://openchainproject.org/partners)
 
 ---
 

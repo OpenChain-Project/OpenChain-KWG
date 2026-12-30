@@ -119,7 +119,7 @@ There are three ways to officially have ISO/IEC 18974 conformance recognized.
 
 Complete the online checklist provided by the OpenChain Project to self-declare conformance. There is no cost and you can start immediately.
 
-- Checklist: [https://certification.openchainproject.org/](https://certification.openchainproject.org/)
+- Checklist: [ISO/IEC 18974 Self-Certification Checklist](https://github.com/OpenChain-Project/Reference-Material/blob/master/OpenChain-Standards-Self-Certification/Checklist/ISO-IEC-18974/en/iso-18974-2023-Self-Certification-Checklist.md)
 - Suitable for: Organizations preparing for certification for the first time or for internal review purposes
 
 ---
@@ -128,7 +128,7 @@ Complete the online checklist provided by the OpenChain Project to self-declare 
 
 An external expert or consulting organization evaluates the security assurance program. This is used to demonstrate the level of conformance to supply chain partners.
 
-- Partner list: [Open Compliance Directory](https://www.openchainproject.org/find-a-partner)
+- Partner list: [Open Compliance Directory](https://openchainproject.org/partners)
 
 ---
 

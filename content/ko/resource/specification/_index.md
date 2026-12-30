@@ -4,14 +4,14 @@ linkTitle: "규격"
 weight: 2
 type: docs
 categories: ["resource"]
-tags: ["ISO/IEC 5230"]
+tags: ["ISO/IEC 5230", "ISO/IEC 18974"]
 description: >
   OpenChain 규격을 한국어로 번역하여 공개합니다.
 ---
 ## OpenChain 규격 이란?
 ![Specification](spec.png) 
 
-OpenChain 규격은 오픈소스 컴플라이언스를 위한 핵심 요구사항을 정의한 12페이지 분량의 표준 규격으로, 기업의 규모나 업종과 관계없이 모든 분야의 회사에 적합하도록 고안되었습니다. 2020년 12월에는 [OpenChain Specification 2.1](https://www.openchainproject.org/contribute-to-the-standard)이 배포됐으며, 기업이 오픈소스 컴플라이언스 달성을 위해 꼭 수행해야 할 여섯 가지 요건에 대한 설명과 기업이 이를 수행하고 있음을 입증할 수 있는 검증 자료 목록을 정의하고 있습니다. 
+OpenChain 규격은 오픈소스 컴플라이언스를 위한 핵심 요구사항을 정의한 12페이지 분량의 표준 규격으로, 기업의 규모나 업종과 관계없이 모든 분야의 회사에 적합하도록 고안되었습니다. 2020년 12월에는 [OpenChain Specification 2.1](https://www.openchainproject.org/contribute-to-the-standard)(ISO/IEC 5230:2020)이 배포됐으며, 기업이 오픈소스 컴플라이언스 달성을 위해 꼭 수행해야 할 여섯 가지 요건에 대한 설명과 기업이 이를 수행하고 있음을 입증할 수 있는 검증 자료 목록을 정의하고 있습니다. 
 
 1. 프로그램 설립
 2. 관련 업무 정의 및 지원
@@ -21,6 +21,10 @@ OpenChain 규격은 오픈소스 컴플라이언스를 위한 핵심 요구사�
 6. 규격 요구사항 준수
 
 오픈소스 컴플라이언스를 처음 시작하는 기업이라면 이와 같은 OpenChain 규격의 요건을 하나씩 충족해나가면서 수준을 향상시킬 수 있습니다. 
+
+### ISO/IEC 18974
+
+ISO/IEC 18974는 오픈소스의 알려진 보안 취약점을 관리하기 위한 핵심 요구사항을 정의한 국제표준입니다. [규격 원문(영문)](https://github.com/OpenChain-Project/Security-Assurance-Specification/tree/main/Security-Assurance-Specification/ISO-18974/en)과 [ISO/IEC 18974 준수 가이드](/guide/iso18974_guide/)를 참고하세요.
 
 ## 규격 번역 정책
 

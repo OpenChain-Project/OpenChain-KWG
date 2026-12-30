@@ -146,7 +146,7 @@ ISO/IEC 5230과 동일한 인증 경로를 공유한다.
 
 ### 자가 인증 (Self-Certification)
 
-OpenChain 자가 인증 플랫폼([certification.openchainproject.org](https://certification.openchainproject.org/))에서
+OpenChain이 공개한 [자가 인증 체크리스트](https://github.com/OpenChain-Project/Reference-Material/blob/master/OpenChain-Standards-Self-Certification/Checklist/ISO-IEC-18974/ko/iso-18974-2023-Self-Certification-Checklist.md)에서
 25개 입증자료 항목을 직접 체크하는 방식이다. 비용이 없고 절차가 간단하여 처음
 인증을 준비하는 조직에 적합하다. 자가 인증 결과는 공개 인증서 없이 내부 점검
 목적으로 활용하거나, 공급망 파트너에게 자체 선언 형태로 제공할 수 있다.
@@ -177,5 +177,5 @@ OpenChain이 승인한 인증 기관을 통해 공식 인증서를 취득하는 
 ## 6. 참고
 
 - 대응 ISO/IEC 5230 조항: [§3.6.1 적합성](../../../iso5230_guide/6-conformance/1-conformance/)
-- ISO/IEC 18974 자가 인증: [https://certification.openchainproject.org/](https://certification.openchainproject.org/)
+- ISO/IEC 18974 자가 인증: [ISO/IEC 18974 자체 인증 체크리스트](https://github.com/OpenChain-Project/Reference-Material/blob/master/OpenChain-Standards-Self-Certification/Checklist/ISO-IEC-18974/ko/iso-18974-2023-Self-Certification-Checklist.md)
 - 전체 조항 체크리스트: [ISO/IEC 18974 준수 가이드](../../)
