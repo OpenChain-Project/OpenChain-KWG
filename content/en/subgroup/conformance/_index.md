@@ -1,12 +1,21 @@
 ---
-title: "Conformance Group"
-weight: 3
+title: "Conformance Group (Inactive)"
+weight: 98
 type: docs
 description: >
   We study how to achieve ISO/IEC 5230 and ISO/IEC 18974 Conformance.
+# 활동을 쉬는 그룹: 사이드바와 서브그룹 목록에서 빼고 subgroup/_index.md 에 링크만 둔다
+toc_hide: true
+hide_summary: true
 ---
 
-## Prpose
+{{% alert title="Notice" %}}
+
+The Conformance Group is currently inactive. If you would like to lead the group, please contact the Steering Committee ([korea-sg-planning@lists.openchainproject.org](mailto:korea-sg-planning@lists.openchainproject.org)).
+
+{{% /alert %}}
+
+## Purpose
 
 The OpenChain Project publishes ISO/IEC 5230, the standard for open source license compliance, and ISO/IEC 18974, the standard for open source security assurance. It provides [self-certification checklists and a conformance process](https://www.openchainproject.org/get-started/conformance) that allow companies to self-verify whether they meet either standard.
 
@@ -14,19 +23,4 @@ With self-certification, companies can determine what is missing and what additi
 
 The Conformance Group is to study and share the best practices and activities that companies must undertake to build these ISO/IEC 5230 and ISO/IEC 18974 Conformant programs.
 
-If you are an open source person in charge of a company looking to build an ISO/IEC 5230 or ISO/IEC 18974 Conformant program, please contact Conformance Group!
-
-## Subscribe
-
-Conformance Group is open to any OpenChain KWG member interested in building an ISO/IEC 5230 or ISO/IEC 18974 Conformant program. Please apply for membership by e-mail to the group Lead (Haksung Jang, haksung@sk.com).
-
-## mailing list
-
-The Conformance Group communicates through mailing lists. You can send inquiry/request emails to all members of the Conformance Group at the email address below.
-
-* korea-sg-conformance@lists.openchainproject.org
-
-
-## Meeting
-
-Conformance Group meets irregularly when discussion is necessary. Refer to the following for the meeting results.
+## Past Meetings

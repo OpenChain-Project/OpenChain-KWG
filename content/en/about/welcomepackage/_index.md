@@ -347,7 +347,6 @@ OpenChain Korea Work Group (KWG) conducts in-depth discussions and collaboration
 ### Currently Operating Subgroups
 
 1. Tooling & Legal Subgroup
-2. Conformance Subgroup
 
 ### Tooling & Legal Subgroup
 
@@ -373,7 +372,7 @@ In August 2024, the existing [Tooling Subgroup](https://korea-wg.openchainprojec
 
 ### Conformance Subgroup
 
-The [Conformance Subgroup](https://korea-wg.openchainproject.org/subgroup/conformance/) focuses on activities for compliance with the OpenChain standard.
+The [Conformance Subgroup](https://korea-wg.openchainproject.org/subgroup/conformance/) studied how to comply with the OpenChain standards and is currently inactive.
 
 The OpenChain Project provides an [online self-certification method](https://certification.openchainproject.org/) for companies to self-check if they meet ISO/IEC 5230.
 
