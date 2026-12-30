@@ -1,0 +1,24 @@
+# 운영위원 재임 기간. 역대 운영위원 페이지(ko/en)의 원본이다.
+# from/to: 위원으로 활동한 첫 해와 마지막 해(임기 만료 예정 포함)
+# chair_from/chair_to: 의장(2022년 정관 확정 전에는 Lead)을 맡은 기간
+# 순서: 현재 의장, 현재 위원, 이전 위원(최근에 마친 사람부터). 적힌 순서대로 표시된다.
+# 근거: 운영위원회 페이지의 명단 변경 기록과 회의록
+first: 2019
+last: 2028
+current: 2027
+members:
+  - {ko: 안다래, en: Darae Ahn, org_ko: 삼성전자, org_en: Samsung Electronics, from: 2024, to: 2028, chair_from: 2027, chair_to: 2028}
+  - {ko: 이서연, en: Seoyeon Lee, org_ko: 라인플러스, org_en: LINE Plus, from: 2020, to: 2027}
+  - {ko: 김소임, en: Soim Kim, org_ko: LG전자, org_en: LG Electronics, from: 2020, to: 2027}
+  - {ko: 이민정, en: Yally Lee, org_ko: 카카오, org_en: Kakao, from: 2026, to: 2027}
+  - {ko: 박지민, en: Jimin Park, org_ko: LG AI연구원, org_en: LG AI Research, from: 2027, to: 2028}
+  - {ko: 류현주, en: Hyunjoo Ryu, org_ko: 한컴, org_en: Hancom, from: 2027, to: 2028}
+  - {ko: 박원재, en: Wonjae Park, org_ko: LG전자, org_en: LG Electronics, from: 2027, to: 2028}
+  - {ko: 백송하, en: Song-ha Baek, org_ko: 현대자동차, org_en: Hyundai Motor Company, from: 2027, to: 2028}
+  - {ko: 이민애, en: Minae Lee, org_ko: 카카오뱅크, org_en: KakaoBank, from: 2027, to: 2028}
+  - {ko: 장학성, en: Haksung Jang, org_ko: SK텔레콤, org_en: SK telecom, from: 2019, to: 2026, chair_from: 2019, chair_to: 2026}
+  - {ko: 황은경, en: Violet Hwang, org_ko: 카카오, org_en: Kakao, from: 2022, to: 2026}
+  - {ko: 정윤환, en: Yunhwan Jung, org_ko: 삼성전자, org_en: Samsung Electronics, from: 2022, to: 2026}
+  - {ko: 한지호, en: Jiho Han, org_ko: NCSOFT, org_en: NCSOFT, from: 2020, to: 2025}
+  - {ko: 한다솜, en: Dasom Han, org_ko: NCSOFT, org_en: NCSOFT, from: 2020, to: 2023}
+  - {ko: 황민호, en: Robin Hwang, org_ko: 카카오, org_en: Kakao, from: 2020, to: 2022}

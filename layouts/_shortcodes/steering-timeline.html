@@ -1,0 +1,39 @@
+{{- /* 운영위원 재임 기간 표. 원본은 data/steering.yaml 이고 ko/en 페이지가 함께 쓴다. */ -}}
+{{- $ko := eq site.Language.Lang "ko" -}}
+{{- $d := hugo.Data.steering -}}
+{{- $years := seq $d.first $d.last -}}
+{{- $chair := cond $ko "의장" "Chair" -}}
+{{- $member := cond $ko "위원" "Member" -}}
+<div class="kwg-terms">
+  <p class="kwg-terms__legend" aria-hidden="true">
+    <span><i class="is-chair"></i>{{ $chair }}</span>
+    <span><i class="is-member"></i>{{ $member }}</span>
+  </p>
+  <table class="td-initial">
+    <thead>
+      <tr>
+        <th scope="col">{{ cond $ko "이름" "Name" }}</th>
+        {{- range $years }}
+        <th scope="col"{{ if eq . $d.current }} class="is-current"{{ end }}>{{ . }}</th>
+        {{- end }}
+      </tr>
+    </thead>
+    <tbody>
+      {{- range $m := $d.members }}
+      <tr>
+        <th scope="row">{{ cond $ko $m.ko $m.en }} <small>{{ cond $ko $m.org_ko $m.org_en }}</small></th>
+        {{- range $y := $years }}
+        {{- $on := and (ge $y $m.from) (le $y $m.to) }}
+        {{- $lead := false }}
+        {{- with $m.chair_from }}{{ $lead = and (ge $y .) (le $y $m.chair_to) }}{{ end }}
+        <td{{ if eq $y $d.current }} class="is-current"{{ end }}>
+          {{- if $on -}}
+          <span class="kwg-terms__bar{{ if $lead }} is-chair{{ end }}{{ if eq $y $m.from }} is-start{{ end }}{{ if eq $y $m.to }} is-end{{ end }}"><span class="visually-hidden">{{ cond $lead $chair $member }}</span></span>
+          {{- end -}}
+        </td>
+        {{- end }}
+      </tr>
+      {{- end }}
+    </tbody>
+  </table>
+</div>

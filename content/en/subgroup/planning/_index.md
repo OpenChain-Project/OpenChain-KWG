@@ -17,7 +17,7 @@ The Steering Committee is the organization that manages the OpenChain KWG and pe
 
 ## Member
 
-* Darae Ahn, Samsung Electronics (Lead, ~2027.12)
+* Darae Ahn, Samsung Electronics (Lead, ~2028.12)
 * Seoyeon Lee, Line Plus (~2027.12)
 * Soim Kim, LG Electronics (~2027.12)
 * Yally Lee, Kakao (~2027.12)
@@ -27,7 +27,7 @@ The Steering Committee is the organization that manages the OpenChain KWG and pe
 * Song-ha Baek, Hyundai Motor Company (~2028.12)
 * Minae Lee, KakaoBank (~2028.12)
 
-Earlier lineups are on the [Steering Committee lineage]({{< relref "/subgroup/planning/lineage" >}}) page.
+Earlier lineups are on the [Steering Committee History]({{< relref "/subgroup/planning/lineage" >}}) page.
 
 ## Contact
 

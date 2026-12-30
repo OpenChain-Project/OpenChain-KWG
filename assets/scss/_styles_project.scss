@@ -1288,3 +1288,77 @@ a.kwg-hero__badge:hover {
   height: auto;
   object-fit: contain;
 }
+
+// ── 역대 운영위원: 재임 기간 표 ─────────────────────────
+// 원본 데이터는 data/steering.yaml, 렌더는 layouts/_shortcodes/steering-timeline.html.
+// 표에 td-initial 클래스를 붙여 테마의 기본 표 스타일(여백, 줄무늬)을 끈다.
+.td-content .kwg-terms {
+  --term-member: #a9c1dc;
+  --term-chair: #1f4e86;
+  margin: 1.5rem 0 2rem;
+  overflow-x: auto;
+
+  table {
+    display: table;
+    width: 100%;
+    max-width: 56rem;
+    border-collapse: collapse;
+    font-size: $text-sm;
+  }
+  th, td {
+    padding: 0;
+    vertical-align: middle;
+    border: 0;
+    border-bottom: 1px solid var(--bs-border-color);
+  }
+  thead th {
+    padding: 0.5rem 0;
+    text-align: center;
+    font-weight: 500;
+    color: var(--bs-secondary-color);
+    font-variant-numeric: tabular-nums;
+  }
+  thead th:first-child { text-align: left; }
+  thead th.is-current { font-weight: 700; color: var(--bs-body-color); }
+  td { min-width: 1.75rem; height: 2.5rem; }
+  td.is-current, thead th.is-current { background: var(--bs-tertiary-bg); }
+  tbody th {
+    padding-right: 1rem;
+    text-align: left;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  small { margin-left: 0.35rem; font-weight: 400; color: var(--bs-secondary-color); }
+}
+.kwg-terms__bar {
+  display: block;
+  height: 1rem;
+  background: var(--term-member);
+  &.is-chair { background: var(--term-chair); }
+  &.is-start { margin-left: 3px; border-radius: 3px 0 0 3px; }
+  &.is-end { margin-right: 3px; border-radius: 0 3px 3px 0; }
+  &.is-start.is-end { border-radius: 3px; }
+}
+.kwg-terms__legend {
+  display: flex;
+  gap: 1.25rem;
+  margin-bottom: 0.75rem;
+  font-size: $text-sm;
+  i { display: inline-block; width: 1.5rem; height: 0.75rem; margin-right: 0.4rem; border-radius: 3px; }
+  .is-chair { background: var(--term-chair); }
+  .is-member { background: var(--term-member); }
+}
+[data-bs-theme="dark"] .td-content .kwg-terms {
+  --term-member: #4a6484;
+  --term-chair: #9cc4f2;
+}
+@media (max-width: 575.98px) {
+  .td-content .kwg-terms {
+    table { table-layout: fixed; }
+    td { min-width: 0; }
+    thead th { font-size: 0.6875rem; }
+    thead th:first-child { width: 5.75rem; }
+    tbody th { padding: 0.35rem 0.5rem 0.35rem 0; white-space: normal; }
+    small { display: block; margin-left: 0; }
+  }
+}
