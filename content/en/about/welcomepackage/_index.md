@@ -428,15 +428,17 @@ The Steering Committee operates with the following main objectives:
     - Exchanging with OpenChain work groups in other countries
     - Building cooperative relationships with domestic open source communities
 
-### Current Steering Committee Members (as of 2024)
+### Current Steering Committee Members (as of 2027)
 
-- Haksung Jang, SK Telecom (Lead)
-- Eun Kyung Hwang, Kakao
-- Seo Yeon Lee, LINE Plus
-- So Im Kim, LG Electronics
-- Ji Ho Han, NCSOFT
-- Yun Hwan Jung, Samsung Electronics
-- Da Rae Ahn, Samsung Electronics
+- Darae Ahn, Samsung Electronics (Lead)
+- Seoyeon Lee, Line Plus
+- Soim Kim, LG Electronics
+- Yally Lee, Kakao
+- Jimin Park, LG AI Research
+- Hyunjoo Ryu, Hancom
+- Wonjae Park, LG Electronics
+- Song-ha Baek, Hyundai Motor Company
+- Minae Lee, KakaoBank
 
 Each member contributes to the group's development by aligning their company's open source strategy with KWG's goals.
 

@@ -70,7 +70,7 @@
     <text x="898" y="234">삼성전자</text>
   </g>
   <path d="M566 246 V280" stroke-width="1.5" stroke="#7c2432" fill="none"/>
-  <text x="20" y="312" font-size="12" fill="#7c2432">현재 · 2026</text>
+  <text x="20" y="312" font-size="12" fill="#7c2432">2026</text>
   <g stroke-width="1.25" stroke="#7c2432" fill="none">
     <path d="M336 272 H500"/>
     <path d="M632 272 H796"/>
@@ -102,8 +102,11 @@
   <g stroke-width="1">
     <rect x="190" y="380" width="170" height="58" fill="#fffaf2" stroke="#2b2418"/>
     <rect x="384" y="380" width="170" height="58" fill="#fffaf2" stroke="#2b2418"/>
-    <rect x="578" y="380" width="170" height="58" fill="#fffaf2" stroke="#2b2418"/>
+    <rect x="578" y="380" width="170" height="58" stroke-width="1.4" fill="#f6e6c0" stroke="#8d6a2b"/>
     <rect x="772" y="380" width="170" height="58" fill="#fffaf2" stroke="#2b2418"/>
+  </g>
+  <g transform="translate(663 376) scale(0.45)" fill="#8d6a2b">
+    <path d="M-16 10 L-12 0 L-6 7 L0 -4 L6 7 L12 0 L16 10 Z"/>
   </g>
   <g font-size="15" text-anchor="middle" fill="#2b2418">
     <text x="275" y="406">이서연</text>
