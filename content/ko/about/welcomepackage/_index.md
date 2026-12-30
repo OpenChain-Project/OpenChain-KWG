@@ -378,7 +378,7 @@ OpenChain Korea Work Group(KWG)은 다양한 Subgroup을 통해 특정 분야에
 
 ### Conformance Subgroup
 
-[Conformance Subgroup](https://korea-wg.openchainproject.org/subgroup/conformance/)은 OpenChain 표준 준수 방법을 연구한 그룹이며, 현재 활동을 쉬고 있습니다.
+[Conformance Subgroup](https://korea-wg.openchainproject.org/subgroup/conformance/)은 OpenChain 표준 준수 방법을 연구한 그룹이며, 현재는 운영하지 않습니다.
 
 OpenChain Project는 기업이 ISO/IEC 5230을 충족하는지 자체적으로 확인할 수 있도록 [온라인 자체 인증 방법](https://certification.openchainproject.org/)을 제공합니다. 
 

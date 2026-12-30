@@ -4,14 +4,14 @@ weight: 98
 type: docs
 description: >
   ISO/IEC 5230과 ISO/IEC 18974를 준수하기 위한 방법을 연구합니다. 
-# 활동을 쉬는 그룹: 사이드바와 서브그룹 목록에서 빼고 subgroup/_index.md 에 링크만 둔다
+# 운영하지 않는 그룹: 사이드바와 서브그룹 목록에서 빼고 subgroup/_index.md 에 링크만 둔다
 toc_hide: true
 hide_summary: true
 ---
 
 {{% alert title="안내" %}}
 
-Conformance Group은 현재 활동을 쉬고 있습니다. 그룹을 다시 이끌어 주실 분은 운영위원회([korea-sg-planning@lists.openchainproject.org](mailto:korea-sg-planning@lists.openchainproject.org))로 연락해 주세요.
+Conformance Group은 현재 운영하지 않습니다. 그룹을 다시 이끌어 주실 분은 운영위원회([korea-sg-planning@lists.openchainproject.org](mailto:korea-sg-planning@lists.openchainproject.org))로 연락해 주세요.
 
 {{% /alert %}}
 
