@@ -10,7 +10,3 @@ menu:
   main:
     weight: 50
 ---
-
-The topics of the former [Tooling Group](tooling/) are now covered by the Tooling & Legal Group. The [Conformance Group](conformance/) is currently inactive.
-
-Subgroups operated by OpenChain KWG are as follows.

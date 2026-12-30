@@ -4,9 +4,6 @@ weight: 98
 type: docs
 description: >
   ISO/IEC 5230과 ISO/IEC 18974를 준수하기 위한 방법을 연구합니다. 
-# 운영하지 않는 그룹: 사이드바와 서브그룹 목록에서 빼고 subgroup/_index.md 에 링크만 둔다
-toc_hide: true
-hide_summary: true
 ---
 
 {{% alert title="안내" %}}
