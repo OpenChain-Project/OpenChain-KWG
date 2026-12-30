@@ -144,7 +144,7 @@ ISO/IEC 5230의 25개 입증자료를 **구축 우선순위** 기준으로 5단�
 
 {{% alert title="자가 인증 바로 시작하기" color="success" %}}
 Phase 1~5를 모두 완료했다면 OpenChain 자가 인증 체크리스트로 준수 여부를 공식 선언할 수 있다.
-[https://certification.openchainproject.org/](https://certification.openchainproject.org/)
+[ISO/IEC 5230 자체 인증 체크리스트](https://github.com/OpenChain-Project/Reference-Material/blob/master/OpenChain-Standards-Self-Certification/Checklist/ISO-IEC-5230/ko/iso-5230-2020-Self-Certification-Checklist.md)
 {{% /alert %}}
 
 ## 전체 조항 체크리스트
@@ -207,7 +207,7 @@ ISO/IEC 5230 준수 여부를 공식적으로 인정받는 방법은 세 가지�
 OpenChain 프로젝트가 제공하는 온라인 체크리스트를 작성하여 자체적으로 준수 여부를
 선언한다. 비용이 없으며 즉시 시작할 수 있다.
 
-- 체크리스트: [https://certification.openchainproject.org/](https://certification.openchainproject.org/)
+- 체크리스트: [ISO/IEC 5230 자체 인증 체크리스트](https://github.com/OpenChain-Project/Reference-Material/blob/master/OpenChain-Standards-Self-Certification/Checklist/ISO-IEC-5230/ko/iso-5230-2020-Self-Certification-Checklist.md)
 - 적합 대상: 인증을 처음 준비하거나 내부 점검 용도
 
 ---
@@ -217,7 +217,7 @@ OpenChain 프로젝트가 제공하는 온라인 체크리스트를 작성하여
 외부 전문가 또는 컨설팅 기관이 오픈소스 프로그램을 평가한다. 자가 인증보다 신뢰도가
 높으며, 공급망 파트너에게 준수 수준을 입증하는 데 활용된다.
 
-- 파트너 목록: [Open Compliance Directory](https://www.openchainproject.org/find-a-partner)
+- 파트너 목록: [Open Compliance Directory](https://openchainproject.org/partners)
 
 ---
 

@@ -30,7 +30,7 @@ KWG는 설립 이후 다음과 같은 주요 성과와 마일스톤을 달성했
 1. **정기 모임 개최**: 매 분기마다 [정기 모임](https://korea-wg.openchainproject.org/meeting/)을 진행하며, 코로나 이후에는 3년 만에 오프라인 모임을 재개했습니다.
 2. **기업 간 협력 강화**: LG전자, SK텔레콤, 카카오, 현대자동차, 삼성전자 등 주요 기업들의 오픈소스 담당자들이 참여하여 협력을 강화했습니다.
 3. **오픈소스 관리 가이드 개발**: 기업들이 효과적으로 오픈소스를 관리할 수 있도록 상세한 [가이드](https://korea-wg.openchainproject.org/guide/opensource_for_enterprise/)를 개발하고 공유했습니다.
-4. **커뮤니티 확장**: 현재 약 70명의 멤버가 활발히 활동하며, 5-6년 이상의 지속적인 커뮤니티 활동을 통해 높은 수준의 전문성을 갖추게 되었습니다.
+4. **커뮤니티 확장**: 2026년 9월 기준 약 190명의 멤버가 참여하고 있으며, 2019년부터 이어 온 지속적인 커뮤니티 활동을 통해 높은 수준의 전문성을 갖추게 되었습니다.
 5. **온라인 플랫폼 구축**: [GitHub](https://github.com/OpenChain-KWG)를 통해 문서와 자료를 공유하고, Discord 채널을 통해 멤버 간 소통을 활성화했습니다.
 
 KWG는 이러한 활동을 통해 한국 기업들의 오픈소스 관리 수준을 높이고, 글로벌 오픈소스 생태계에 기여하고 있습니다. 앞으로도 지속적인 협력과 지식 공유를 통해 더 많은 기업들이 효과적으로 오픈소스를 활용하고 관리할 수 있도록 지원할 예정입니다.
@@ -46,9 +46,9 @@ OpenChain Korea Work Group(KWG)은 오픈소스 컴플라이언스에 관심 있
 1. **주기**: KWG는 분기별로 [정기 모임](https://korea-wg.openchainproject.org/meeting/)을 개최합니다. 즉, 연 4회 모임이 있습니다.
 2. **일정 공지**: 다음 모임의 구체적인 날짜와 장소는 KWG 웹사이트와 메일링 리스트를 통해 공지됩니다.
 3. **최근 모임**:
-    - [21차 모임](https://korea-wg.openchainproject.org/meeting/21st/): 2024년 3월 26일 (화) / 카카오 판교아지트
-    - [22차 모임](https://korea-wg.openchainproject.org/meeting/22nd/): 2024년 6월 20일 (목) / CJ Talent Training Center
-    - [23차 모임](https://korea-wg.openchainproject.org/meeting/23rd/): 2024년 9월 10일 (화) / ETRI 서울사옥
+    - [30차 모임](https://korea-wg.openchainproject.org/meeting/2026/30th/): 2026년 6월 9일 (화) / 카카오뱅크
+    - [31차 모임](https://korea-wg.openchainproject.org/meeting/2026/31st/): 2026년 9월 8일 (화) / CJ
+    - [32차 모임](https://korea-wg.openchainproject.org/meeting/2026/32nd/): 2026년 12월 8일 (화) / 현대오토에버
 
 #### 참여 방법
 
@@ -236,10 +236,11 @@ OpenChain Korea Work Group(KWG)은 회원들의 오픈소스 관리 역량 강�
 KWG 웹사이트([https://korea-wg.openchainproject.org/](https://korea-wg.openchainproject.org/))는 다음과 같은 주요 섹션으로 구성되어 있습니다:
 
 1. [About](https://korea-wg.openchainproject.org/about/): KWG의 소개, 가입 방법, 멤버 목록 등을 확인할 수 있습니다.
-2. [Meeting](https://korea-wg.openchainproject.org/meeting/): 정기 모임 일정과 과거 모임의 발표 자료를 제공합니다.
-3. [Resource](https://korea-wg.openchainproject.org/resource/): 오픈소스 관리에 필요한 각종 문서와 도구를 소개합니다.
-4. [Blog](https://korea-wg.openchainproject.org/blog/): KWG 멤버들의 오픈소스 관련 경험과 인사이트를 공유하는 공간입니다.
-5. [Subgroup](https://korea-wg.openchainproject.org/subgroup/): 특정 주제에 대해 심도 있게 다루는 소그룹 활동 정보를 제공합니다.
+2. [Guide](https://korea-wg.openchainproject.org/guide/): 국제표준 준수와 오픈소스 관리를 위한 가이드, 템플릿, 도구를 제공합니다.
+3. [Meeting](https://korea-wg.openchainproject.org/meeting/): 정기 모임 일정과 과거 모임의 발표 자료를 제공합니다.
+4. [Resource](https://korea-wg.openchainproject.org/resource/): 오픈소스 관리에 필요한 각종 문서와 도구를 소개합니다.
+5. [Blog](https://korea-wg.openchainproject.org/blog/): KWG 멤버들의 오픈소스 관련 경험과 인사이트를 공유하는 공간입니다.
+6. [Subgroup](https://korea-wg.openchainproject.org/subgroup/): 특정 주제에 대해 심도 있게 다루는 소그룹 활동 정보를 제공합니다.
 
 ### 기업 오픈소스 관리 가이드 활용법
 
@@ -250,7 +251,7 @@ KWG에서 제공하는 "[기업 오픈소스 관리 가이드](https://korea-wg.
 3. 프로세스 구축: "[프로세스](https://korea-wg.openchainproject.org/guide/opensource_for_enterprise/3-process/)" 부분을 활용하여 자사의 개발 환경에 맞는 프로세스를 설계합니다.
 4. 도구 선택: "[도구](https://korea-wg.openchainproject.org/guide/opensource_for_enterprise/4-tool/)" 섹션에서 소개하는 다양한 도구 중 자사에 적합한 것을 선택합니다.
 5. 교육 프로그램 개발: "[교육](https://korea-wg.openchainproject.org/guide/opensource_for_enterprise/5-training/)" 부분을 참고하여 임직원 대상 교육 프로그램을 개발합니다.
-6. 준수 선언: "[준수](https://korea-wg.openchainproject.org/guide/opensource_for_enterprise/5-training/)" 섹션을 통해 자사의 컴플라이언스 수준을 점검하고, 준수 하고 있음을 선언합니다.
+6. 준수 선언: "[준수 선언](https://korea-wg.openchainproject.org/guide/opensource_for_enterprise/6-conforming/)" 섹션을 통해 자사의 컴플라이언스 수준을 점검하고, 준수 하고 있음을 선언합니다.
 
 ### 추천 외부 리소스 및 학습 자료 목록
 
@@ -380,11 +381,9 @@ OpenChain Korea Work Group(KWG)은 다양한 Subgroup을 통해 특정 분야에
 
 [Conformance Subgroup](https://korea-wg.openchainproject.org/subgroup/conformance/)은 OpenChain 표준 준수 방법을 연구한 그룹이며, 현재는 운영하지 않습니다.
 
-OpenChain Project는 기업이 ISO/IEC 5230을 충족하는지 자체적으로 확인할 수 있도록 [온라인 자체 인증 방법](https://certification.openchainproject.org/)을 제공합니다. 
+OpenChain Project는 기업이 ISO/IEC 5230과 ISO/IEC 18974를 충족하는지 자체적으로 확인할 수 있도록 [자체 인증 체크리스트와 절차](https://openchainproject.org/get-started/conformance)를 제공합니다.
 
-기업은 자체 인증을 통해 부족한 부분이 무엇인지, 추가로 필요한 활동이 무엇인지 판단할 수 있습니다. 만약, 오픈소스 컴플라이언스 체계가 잘 구축된 기업이 ISO/IEC 5230 자체 인증 질문지의 모든 항목을 Yes로 대답할 수 있다면 이 결과를 웹사이트상에 제출할 수 있습니다(Conforming Submission). 그러면 ISO/IEC 5230 준수(Conformant) 기업으로 인정됨과 동시에, OpenChain 프로젝트의 웹사이트에서 ISO/IEC 5230 준수 프로그램을 갖춘 기업 목록에 기업의 로고를 등록할 수 있게 됩니다.
-
-Conformance Group은 기업이 이러한 ISO/IEC 5230 Conformant 프로그램을 구축하기 위해 수행해야 하는 활동 및 Best Practice를 연구하고 공유하기 위한 그룹입니다.
+기업은 자체 인증을 통해 부족한 부분이 무엇인지, 추가로 필요한 활동이 무엇인지 판단할 수 있습니다. 자체 인증 질문지의 모든 항목을 Yes로 대답할 수 있다면 이 결과를 웹사이트상에 제출할 수 있습니다(Conforming Submission). 그러면 해당 표준 준수(Conformant) 기업으로 인정됨과 동시에, OpenChain 프로젝트의 웹사이트에서 준수 프로그램을 갖춘 기업 목록에 기업의 로고를 등록할 수 있게 됩니다.
 
 ### Subgroup 참여 방법
 
@@ -542,7 +541,7 @@ OpenChain 프로젝트는 오픈소스 소프트웨어의 효과적인 관리와
 2. [독립 평가](https://endjin.com/blog/2023/01/what-is-openchain-and-why-is-it-useful-part-three-the-openchain-specification-explained): OpenChain 공인 파트너를 통해 독립적인 평가를 받습니다.
 3. [제3자 인증](https://en.wikipedia.org/wiki/ISO/IEC_5230): 공인된 인증 기관을 통해 공식 인증을 획득합니다.
 
-표준 준수를 위한 자세한 방법은 다음의 [발표 자료](https://korea-wg.openchainproject.org/meeting/9th/OpenChain_Korea_20210311_howto.pptx)와 영상을 참고하실 수 있습니다.
+표준 준수를 위한 자세한 방법은 다음의 [발표 자료](https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-legacy/OpenChain_Korea_20210311_howto.pptx)와 영상을 참고하실 수 있습니다.
 
 {{< youtube id="ifauIfkRLT8" >}}
 

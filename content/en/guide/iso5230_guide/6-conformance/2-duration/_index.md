@@ -95,5 +95,5 @@ Response Deadline (18 months): YYYY-MM-DD
 ## 5. References
 
 - Check latest OpenChain specification version: [https://www.openchainproject.org/license-compliance](https://www.openchainproject.org/license-compliance)
-- Self-certification renewal: [https://certification.openchainproject.org/](https://certification.openchainproject.org/)
+- Self-certification renewal: [ISO/IEC 5230 Self-Certification Checklist](https://github.com/OpenChain-Project/Reference-Material/blob/master/OpenChain-Standards-Self-Certification/Checklist/ISO-IEC-5230/en/iso-5230-2020-Self-Certification-Checklist.md)
 - §3.6.1 Conformance: [Previous Clause](../1-conformance/)

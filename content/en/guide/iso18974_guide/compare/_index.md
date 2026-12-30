@@ -73,4 +73,4 @@ The practical workload for an organization with a 5230 framework to additionally
 - [ISO/IEC 5230 Conformance Guide](../../iso5230_guide/)
 - [ISO/IEC 18974 Conformance Guide](../)
 - [Enterprise Open Source Management Guide](../../../opensource_for_enterprise/)
-- [OpenChain Self-Certification](https://certification.openchainproject.org/)
+- [OpenChain Self-Certification](https://openchainproject.org/get-started/conformance)

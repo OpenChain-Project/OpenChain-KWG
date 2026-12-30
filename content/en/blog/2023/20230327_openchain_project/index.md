@@ -53,7 +53,7 @@ These standards define the core requirements companies need to manage open sourc
 
 ### Self-Certification
 
-The OpenChain Project also provides a checklist for [Self-Certification](https://github.com/OpenChain-Project/Reference-Material/tree/master/Self-Certification). Companies can raise their level of open source management by working through the checklist items one by one.
+The OpenChain Project also provides a checklist for [Self-Certification](https://github.com/OpenChain-Project/Reference-Material/tree/master/OpenChain-Standards-Self-Certification). Companies can raise their level of open source management by working through the checklist items one by one.
 
 ![Untitled](Untitled_5.png)
 

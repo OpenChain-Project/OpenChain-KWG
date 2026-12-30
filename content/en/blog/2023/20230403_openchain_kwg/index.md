@@ -38,11 +38,11 @@ In the first part of this meeting, there were presentations on the latest domest
 
 ### OpenChain Global Update (Linux Foundation, Shane Coughlan)
 
-[Shane Coughlan](https://jp.linkedin.com/in/shanecoughlan), General Manager of the Linux Foundation's OpenChain Project, attended in person and introduced the [Global Trend of the OpenChain Project](https://korea-wg.openchainproject.org/meeting/17th/global-updates-public.pdf).
+[Shane Coughlan](https://jp.linkedin.com/in/shanecoughlan), General Manager of the Linux Foundation's OpenChain Project, attended in person and introduced the [Global Trend of the OpenChain Project](https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2023/global-updates-public.pdf).
 
 ![Untitled](./Untitled_2.png)
 
-In addition to ISO/IEC 5230, the standard for open source compliance, [ISO/IEC 18974](https://www.iso.org/standard/86450.html), a standard for security, is also under development. This standard is expected to soon be registered as an official ISO standard, and a [Self-Checklist](https://github.com/OpenChain-Project/Reference-Material/blob/master/Self-Certification/Checklist/DIS-18974/en/DIS-18974-Self-Certification-Checklist-2.0.md) that companies must comply with has also been published. Companies can use these materials to carry out efficient open source risk management.
+In addition to ISO/IEC 5230, the standard for open source compliance, [ISO/IEC 18974](https://www.iso.org/standard/86450.html), a standard for security, is also under development. This standard is expected to soon be registered as an official ISO standard, and a [Self-Checklist](https://github.com/OpenChain-Project/Reference-Material/blob/master/OpenChain-Standards-Self-Certification/Checklist/ISO-IEC-18974/en/Legacy-Version/DIS-18974-Self-Certification-Checklist-2.0.md) that companies must comply with has also been published. Companies can use these materials to carry out efficient open source risk management.
 
 Shane also brought souvenirs for KWG members, which received a great response. (Thank you, Shane.)
 
@@ -50,7 +50,7 @@ Shane also brought souvenirs for KWG members, which received a great response. (
 
 ### Introduction to the OpenChain Security Standard (SK telecom, Haksung Jang)
 
-[ISO/IEC 5230](https://www.iso.org/standard/81039.html) is the international standard for open source compliance. This standard was registered with ISO in 2020, and [many companies around the world comply with this standard](https://www.openchainproject.org/community-of-conformance) to carry out open source compliance management well. The reason companies need to manage open source is not only license compliance but also the risk of security vulnerabilities. The OpenChain Project has created a standard for security vulnerability management, [ISO/IEC 18974](https://www.iso.org/standard/86450.html), the OpenChain security assurance specification. I gave a [brief summary introduction](https://korea-wg.openchainproject.org/meeting/17th/OpenChain%EB%B3%B4%EC%95%88%EB%B3%B4%EC%A6%9D%EA%B7%9C%EA%B2%A9%EC%86%8C%EA%B0%9C_20230328_%EC%9E%A5%ED%95%99%EC%84%B1.pdf) of what this standard consists of.
+[ISO/IEC 5230](https://www.iso.org/standard/81039.html) is the international standard for open source compliance. This standard was registered with ISO in 2020, and [many companies around the world comply with this standard](https://www.openchainproject.org/community-of-conformance) to carry out open source compliance management well. The reason companies need to manage open source is not only license compliance but also the risk of security vulnerabilities. The OpenChain Project has created a standard for security vulnerability management, [ISO/IEC 18974](https://www.iso.org/standard/86450.html), the OpenChain security assurance specification. I gave a [brief summary introduction](https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2023/OpenChain_SecurityAssurance_Intro_20230328_JangHakseong.pdf) of what this standard consists of.
 
 ![Untitled](./Untitled_4.png)
 
@@ -60,7 +60,7 @@ This security standard is organized in the same format as ISO/IEC 5230. Instead 
 
 ![Untitled](./Untitled_5.png)
 
-Jungsuk Park of ETRI analyzed the recently filed Stable Diffusion-related lawsuit and introduced AI legal issues. The presentation materials can be found [here](https://korea-wg.openchainproject.org/meeting/17th/OpenChain-KWG_2023%EB%85%843%EC%9B%94_ETRI_%EB%B0%95%EC%A0%95%EC%88%99.pdf).
+Jungsuk Park of ETRI analyzed the recently filed Stable Diffusion-related lawsuit and introduced AI legal issues. The presentation materials can be found [here](https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2023/OpenChain-KWG_2023-03_ETRI_ParkJungsook.pdf).
 
 ![Untitled](./Untitled_6.png)
 
@@ -74,7 +74,7 @@ In Part 2, there were session presentations sharing each company's best practice
 
 ### Dependency Analysis Methods by Tool (Kakao, Hyunji Lim)
 
-Hyunji Lim of Kakao presented a comparative analysis of the dependency analysis methods of open source analysis tools. The presentation materials can be found [here](https://korea-wg.openchainproject.org/meeting/17th/%EB%8F%84%EA%B5%AC%EB%B3%84_%EC%9D%98%EC%A1%B4%EC%84%B1_%EB%B6%84%EC%84%9D_%EB%B0%A9%EC%8B%9D.pdf).
+Hyunji Lim of Kakao presented a comparative analysis of the dependency analysis methods of open source analysis tools. The presentation materials can be found [here](https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2023/Dependency_Analysis_by_Tool.pdf).
 
 ![Untitled](./Untitled_8.png)
 
@@ -84,7 +84,7 @@ She identified and shared the dependency analysis methods of the representative 
 
 ### OSORI (LG Electronics, Soim Kim)
 
-Soim Kim of LG Electronics gave a [session presentation](https://korea-wg.openchainproject.org/meeting/17th/230328_History_of_OSORI_%EB%B0%9C%ED%91%9C%EC%9A%A9.pdf) introducing the OSORI project.
+Soim Kim of LG Electronics gave a [session presentation](https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2023/230328_History_of_OSORI_presentation.pdf) introducing the OSORI project.
 
 ![Untitled](./Untitled_10.png)
 
@@ -94,7 +94,7 @@ OSORI is an open source project that discloses open source information data so t
 
 ### FOSSLight Roadmap (LG Electronics, Kyungae Kim)
 
-[FOSSLight](https://fosslight.org/) is an integrated open source management system developed in-house by LG Electronics, which was [open-sourced in 2021](https://live.lge.co.kr/lg-fosslight/) for anyone to use. Kyungae Kim of LG Electronics introduced the 2023 [FOSSLight Roadmap](https://korea-wg.openchainproject.org/meeting/17th/230328_FOSSLight_2023_%EB%A1%9C%EB%93%9C%EB%A7%B5_%EA%B3%B5%EC%9C%A0.pdf).
+[FOSSLight](https://fosslight.org/) is an integrated open source management system developed in-house by LG Electronics, which was [open-sourced in 2021](https://live.lge.co.kr/lg-fosslight/) for anyone to use. Kyungae Kim of LG Electronics introduced the 2023 [FOSSLight Roadmap](https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2023/230328_FOSSLight_2023_Roadmap.pdf).
 
 ![Untitled](./Untitled_12.png)
 
@@ -116,7 +116,7 @@ The OLIVE Platform added the OLIVE CLI feature, which can be used safely even wh
 
 ### onot Has Gotten Pretty Usable! (Kakao, Hyeonmin Han)
 
-[onot](https://github.com/sktelecom/onot) is an open source project jointly developed by SK telecom and Kakao. It is a tool that automatically converts an SBOM written in the [SPDX](https://spdx.org/) format into an open source notice. Hyeonmin Han of Kakao introduced the new features recently added to onot. The presentation materials can be found [here](https://korea-wg.openchainproject.org/meeting/17th/openchain_kwg_17th_onot.pdf).
+[onot](https://github.com/sktelecom/onot) is an open source project jointly developed by SK telecom and Kakao. It is a tool that automatically converts an SBOM written in the [SPDX](https://spdx.org/) format into an open source notice. Hyeonmin Han of Kakao introduced the new features recently added to onot. The presentation materials can be found [here](https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2023/openchain_kwg_17th_onot.pdf).
 
 ![Untitled](./Untitled_16.png)
 

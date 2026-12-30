@@ -40,11 +40,11 @@ aliases:
 
 ### OpenChain Global Updat (Linux Foundation, Shane Coughlan)
 
-Linux Foundation의 OpenChain Project General Manager [Shane Coughlan](https://jp.linkedin.com/in/shanecoughlan)은 직접 참석하여 [OpenChain Project의 Global Trend](https://korea-wg.openchainproject.org/meeting/17th/global-updates-public.pdf)를 소개했습니다.
+Linux Foundation의 OpenChain Project General Manager [Shane Coughlan](https://jp.linkedin.com/in/shanecoughlan)은 직접 참석하여 [OpenChain Project의 Global Trend](https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2023/global-updates-public.pdf)를 소개했습니다.
 
 ![Untitled](./Untitled_2.png)
 
-오픈소스 컴플라이언스를 위한 표준인 ISO/IEC 5230뿐만 아니라 보안을 위한 표준인 [ISO/IEC 18974](https://www.iso.org/standard/86450.html)도 개발 중입니다. 이 표준은 곧 공식 ISO 표준으로 등록될 예정이며, 기업이 준수해야 할 [Self-Checklist](https://github.com/OpenChain-Project/Reference-Material/blob/master/Self-Certification/Checklist/DIS-18974/en/DIS-18974-Self-Certification-Checklist-2.0.md)도 공개되어 있습니다. 이러한 자료들을 활용하여 기업은 효율적인 오픈소스 리스크 관리를 수행할 수 있습니다.
+오픈소스 컴플라이언스를 위한 표준인 ISO/IEC 5230뿐만 아니라 보안을 위한 표준인 [ISO/IEC 18974](https://www.iso.org/standard/86450.html)도 개발 중입니다. 이 표준은 곧 공식 ISO 표준으로 등록될 예정이며, 기업이 준수해야 할 [Self-Checklist](https://github.com/OpenChain-Project/Reference-Material/blob/master/OpenChain-Standards-Self-Certification/Checklist/ISO-IEC-18974/en/Legacy-Version/DIS-18974-Self-Certification-Checklist-2.0.md)도 공개되어 있습니다. 이러한 자료들을 활용하여 기업은 효율적인 오픈소스 리스크 관리를 수행할 수 있습니다.
 
 Shane은 KWG 멤버들을 위한 기념품도 가져와서 큰 호응을 얻기도 하였습니다. (Thank you, Shane)
 
@@ -52,7 +52,7 @@ Shane은 KWG 멤버들을 위한 기념품도 가져와서 큰 호응을 얻기�
 
 ### OpenChain 보안 표준 소개 (SK텔레콤, 장학성)
 
-[ISO/IEC 5230](https://www.iso.org/standard/81039.html)은 오픈소스 컴플라이언스를 위한 국제 표준입니다. 이 표준은 2020년에 ISO에 등록되었으며, 세계의 [많은 기업이 이 표준을 준수](https://www.openchainproject.org/community-of-conformance)하여 오픈소스 컴플라이언스 관리를 훌륭하게 수행하고 있습니다. 기업이 오픈소스를 관리해야 하는 이유는 라이선스 컴플라이언스 뿐만 아니라 보안 취약점에 대한 리스크도 존재하기 때문입니다. OpenChain Project에서는 보안 취약점 관리를 위한 표준, [ISO/IEC 18974](https://www.iso.org/standard/86450.html), OpenChain security assurance specification을 만들었습니다. 저는 이 표준이 어떤 내용으로 구성되어 있는지를 [간단히 요약하여 소개](https://korea-wg.openchainproject.org/meeting/17th/OpenChain%EB%B3%B4%EC%95%88%EB%B3%B4%EC%A6%9D%EA%B7%9C%EA%B2%A9%EC%86%8C%EA%B0%9C_20230328_%EC%9E%A5%ED%95%99%EC%84%B1.pdf)하였습니다. 
+[ISO/IEC 5230](https://www.iso.org/standard/81039.html)은 오픈소스 컴플라이언스를 위한 국제 표준입니다. 이 표준은 2020년에 ISO에 등록되었으며, 세계의 [많은 기업이 이 표준을 준수](https://www.openchainproject.org/community-of-conformance)하여 오픈소스 컴플라이언스 관리를 훌륭하게 수행하고 있습니다. 기업이 오픈소스를 관리해야 하는 이유는 라이선스 컴플라이언스 뿐만 아니라 보안 취약점에 대한 리스크도 존재하기 때문입니다. OpenChain Project에서는 보안 취약점 관리를 위한 표준, [ISO/IEC 18974](https://www.iso.org/standard/86450.html), OpenChain security assurance specification을 만들었습니다. 저는 이 표준이 어떤 내용으로 구성되어 있는지를 [간단히 요약하여 소개](https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2023/OpenChain_SecurityAssurance_Intro_20230328_JangHakseong.pdf)하였습니다. 
 
 ![Untitled](./Untitled_4.png)
 
@@ -62,7 +62,7 @@ Shane은 KWG 멤버들을 위한 기념품도 가져와서 큰 호응을 얻기�
 
 ![Untitled](./Untitled_5.png)
 
-ETRI의 박정숙 님은 최근 제기된 Stable Diffusion 관련 소송을 분석하여 AI 법률 이슈를 소개하였습니다. 발표 자료는 [여기](https://korea-wg.openchainproject.org/meeting/17th/OpenChain-KWG_2023%EB%85%843%EC%9B%94_ETRI_%EB%B0%95%EC%A0%95%EC%88%99.pdf)에서 확인할 수 있습니다. 
+ETRI의 박정숙 님은 최근 제기된 Stable Diffusion 관련 소송을 분석하여 AI 법률 이슈를 소개하였습니다. 발표 자료는 [여기](https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2023/OpenChain-KWG_2023-03_ETRI_ParkJungsook.pdf)에서 확인할 수 있습니다. 
 
 ![Untitled](./Untitled_6.png)
 
@@ -76,7 +76,7 @@ ETRI의 박정숙 님은 최근 제기된 Stable Diffusion 관련 소송을 분�
 
 ### 도구 별 의존성 분석 방식 (카카오, 임현지)
 
-카카오 임현지님은 오픈소스 분석 도구의 의존성 분석 방식을 비교 분석하여 발표하셨습니다. 발표 자료는 [여기](https://korea-wg.openchainproject.org/meeting/17th/%EB%8F%84%EA%B5%AC%EB%B3%84_%EC%9D%98%EC%A1%B4%EC%84%B1_%EB%B6%84%EC%84%9D_%EB%B0%A9%EC%8B%9D.pdf)에서 확인할 수 있습니다.
+카카오 임현지님은 오픈소스 분석 도구의 의존성 분석 방식을 비교 분석하여 발표하셨습니다. 발표 자료는 [여기](https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2023/Dependency_Analysis_by_Tool.pdf)에서 확인할 수 있습니다.
 
 ![Untitled](./Untitled_8.png)
 
@@ -86,7 +86,7 @@ ETRI의 박정숙 님은 최근 제기된 Stable Diffusion 관련 소송을 분�
 
 ### 소리소리 OSORI (LG전자, 김소임)
 
-LG전자 김소임님은 OSORI 프로젝트에 대해 소개하는 [세션 발표](https://korea-wg.openchainproject.org/meeting/17th/230328_History_of_OSORI_%EB%B0%9C%ED%91%9C%EC%9A%A9.pdf)를 하였습니다. 
+LG전자 김소임님은 OSORI 프로젝트에 대해 소개하는 [세션 발표](https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2023/230328_History_of_OSORI_presentation.pdf)를 하였습니다. 
 
 ![Untitled](./Untitled_10.png)
 
@@ -96,7 +96,7 @@ OSORI는 오픈소스 정보 데이터를 공개하여 누구나 쉽게 오픈�
 
 ### FOSSLight Roadmap (LG전자, 김경애)
 
-[FOSSLight](https://fosslight.org/)는 LG전자에서 자체 개발하여 사용하고 있는 오픈소스 관리 통합 시스템을 누구나 사용할 수 있도록 [2021년 오픈소스로 공개](https://live.lge.co.kr/lg-fosslight/)한 프로젝트입니다. LG전자의 김경애 님은 2023년 [FOSSLight Roadmap](https://korea-wg.openchainproject.org/meeting/17th/230328_FOSSLight_2023_%EB%A1%9C%EB%93%9C%EB%A7%B5_%EA%B3%B5%EC%9C%A0.pdf)을 소개하였습니다. 
+[FOSSLight](https://fosslight.org/)는 LG전자에서 자체 개발하여 사용하고 있는 오픈소스 관리 통합 시스템을 누구나 사용할 수 있도록 [2021년 오픈소스로 공개](https://live.lge.co.kr/lg-fosslight/)한 프로젝트입니다. LG전자의 김경애 님은 2023년 [FOSSLight Roadmap](https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2023/230328_FOSSLight_2023_Roadmap.pdf)을 소개하였습니다. 
 
 ![Untitled](./Untitled_12.png)
 
@@ -118,7 +118,7 @@ OLIVE Platform은 소스 코드 노출이 우려되는 경우에도 안심하고
 
 ### onot, 이제 제법 쓸만해졌어요! (카카오, 한현민)
 
-[onot](https://github.com/sktelecom/onot)은 SK텔레콤과 카카오가 공동 개발한 오픈소스 프로젝트 입니다. [SPDX](https://spdx.org/) 규격으로 작성된 SBOM을 오픈소스 고지문으로 자동 변환하는 도구입니다. 카카오의 한현민 님은 최근 onot에 추가된 신규 기능에 대해 소개하였습니다. 발표 자료는 [여기](https://korea-wg.openchainproject.org/meeting/17th/openchain_kwg_17th_onot.pdf)에서 확인할 수 있습니다. 
+[onot](https://github.com/sktelecom/onot)은 SK텔레콤과 카카오가 공동 개발한 오픈소스 프로젝트 입니다. [SPDX](https://spdx.org/) 규격으로 작성된 SBOM을 오픈소스 고지문으로 자동 변환하는 도구입니다. 카카오의 한현민 님은 최근 onot에 추가된 신규 기능에 대해 소개하였습니다. 발표 자료는 [여기](https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-2023/openchain_kwg_17th_onot.pdf)에서 확인할 수 있습니다. 
 
 ![Untitled](./Untitled_16.png)
 

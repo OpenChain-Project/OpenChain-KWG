@@ -33,7 +33,7 @@ At an open source conference in Europe in 2016, Dave Marr, an open source lawyer
 The OpenChain project provides companies with three major things to help them achieve open source compliance more easily:
 
 1. [OpenChain Specification](https://www.openchainproject.org/get-started/conformance)
-2. [OpenChain Conformance Certification](https://certification.openchainproject.org/)
+2. [OpenChain Conformance Certification](https://openchainproject.org/conformance-submission)
 3. [Documentation and Resources](https://www.openchainproject.org/resources)
 
 Let's explore how companies can leverage each of these.
@@ -113,7 +113,7 @@ Let's look at each method.
 Self-certification is the most recommended method by the OpenChain project, with the advantage of being free of charge. The OpenChain Project provides an [ISO/IEC 5230 self-certification website](https://openchainproject.org/checklist-iso-5230-2020) so that companies can verify for themselves whether they comply with the OpenChain Specification. The open source officers of a company can register on this website and begin the online self-certification process. Self-certification proceeds by answering Yes/No questions as shown below.
 
 {{< imgproc question Fit "900x600" >}}
-<center>< Source: https://certification.openchainproject.org/></center>
+<center>< Source: OpenChain Project self-certification website ></center>
 {{< /imgproc >}}
 
 If a company has established its open source compliance system well enough to answer Yes to all the questions in the OpenChain self-certification, it can submit those results on the website (Conforming Submission). After a review by the [Linux Foundation](https://www.linuxfoundation.org/), the company can then declare ISO/IEC 5230 conformance. The typical processing flow is **(1) checklist completion → (2) Conforming Submission → (3) Linux Foundation Review (5-10 business days) → (4) Listing**, with the entire process usually taking 1-2 weeks.
@@ -170,7 +170,7 @@ As of 2024, there are still few buyers or organizations that mandatorily require
 
 For detailed information on the self-certification process, you can refer to the following slides:
 
-* [OpenChain Korea 9th Meeting - How to Self Certify](https://korea-wg.openchainproject.org/meeting/9th/OpenChain_Korea_20210311_howto.pptx)
+* [OpenChain Korea 9th Meeting - How to Self Certify](https://github.com/OpenChain-Project/OpenChain-KWG/releases/download/meeting-slides-legacy/OpenChain_Korea_20210311_howto.pptx)
 
 
 
