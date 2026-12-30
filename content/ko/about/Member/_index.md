@@ -1,7 +1,7 @@
 ---
 title: "참여 기업"
 linkTitle: "참여 기업"
-weight: 4
+weight: 5
 type: docs
 categories: ["about"]
 description: >

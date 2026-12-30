@@ -1,7 +1,7 @@
 ---
 title: "Member"
 linkTitle: "Member"
-weight: 4
+weight: 5
 type: docs
 description: >
   Open source people from major Korean companies and institutions take part in OpenChain KWG.

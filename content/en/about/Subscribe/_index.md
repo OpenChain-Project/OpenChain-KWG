@@ -1,7 +1,7 @@
 ---
 title: "Subscribe"
 linkTitle: "Subscribe"
-weight: 3
+weight: 4
 type: docs
 description: >
   Join the mailing list to receive meeting announcements and registration details by email.
@@ -14,8 +14,8 @@ Open source managers from companies that develop software products/services, or 
 You can sign up for [MAILING LIST](https://lists.openchainproject.org/g/korea-wg) of OpenChain KWG in the following way.
 
 * Please write your name / email / company / work in charge / motivation to join and send it by e-mail. : korea-sg-planning@lists.openchainproject.org
-* Applications are reviewed and approved by the﻿ [Steering Committee](/subgroup/planning/). 
+* Applications are reviewed and approved by the﻿ [Steering Committee](/en/about/steering-committee/). 
 
 ## Inquiry
-If you have any inquiries about joining the OpenChain KWG, please contact [Planning Group](/subgroup/planning/).
+If you have any inquiries about joining the OpenChain KWG, please contact the [Steering Committee](/en/about/steering-committee/).
 * Email: korea-sg-planning@lists.openchainproject.org

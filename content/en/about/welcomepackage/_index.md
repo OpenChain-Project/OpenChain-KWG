@@ -97,7 +97,7 @@ The mailing list is KWG's main official communication channel. This channel is u
 
 ##### Subscription Inquiries:
 
-If you have any additional inquiries regarding joining OpenChain KWG, please contact the [Steering Committee](https://korea-wg.openchainproject.org/subgroup/planning/).
+If you have any additional inquiries regarding joining OpenChain KWG, please contact the [Steering Committee](https://korea-wg.openchainproject.org/en/about/steering-committee/).
 
 ##### Mailing List Usage Guide:
 
@@ -393,7 +393,7 @@ Through Subgroup activities, members can share deeper knowledge in their special
 
 ## 7. Introduction to OpenChain KWG Steering Committee
 
-The [Steering Committee](https://korea-wg.openchainproject.org/subgroup/planning/) of OpenChain Korea Work Group (KWG) is the core operating organization of KWG, playing a crucial role in leading the overall direction and activities of the group.
+The [Steering Committee](https://korea-wg.openchainproject.org/en/about/steering-committee/) of OpenChain Korea Work Group (KWG) is the core operating organization of KWG, playing a crucial role in leading the overall direction and activities of the group.
 
 ### Purpose of the Steering Committee
 
