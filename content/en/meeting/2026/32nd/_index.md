@@ -2,6 +2,7 @@
 title: "32nd Meeting"
 linkTitle: "32nd · 2026.12 Hyundai AutoEver"
 weight: 32
+meeting_date: "2026-12-08"
 type: meeting
 layout: landing
 categories: ["meeting"]
