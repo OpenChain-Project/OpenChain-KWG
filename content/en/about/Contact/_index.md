@@ -16,7 +16,7 @@ The default communication channel of OpenChain KWG is Mailing List. If you have 
 ## MAILING LIST
 
 * To send email to all [members](../member) : korea-wg@lists.openchainproject.org
-* To send email to the management team ([Planning Group](../../subgroup/planning)) : korea-sg-planning@lists.openchainproject.org
+* To send email to the management team ([Steering Committee](../steering-committee)) : korea-sg-planning@lists.openchainproject.org
 * To send email to the [Tooling Group](../../subgroup/tooling) : korea-sg-tooling@lists.openchainproject.org
 
 
@@ -25,4 +25,4 @@ The default communication channel of OpenChain KWG is Mailing List. If you have 
 Also, you can communicate with members of OpenChain KWG on the Discord channel. In Discord, you can have lighter and more casual conversations.
 
 * OpenChain KWG Discord : https://discord.com/channels/1177116701561729104/
-* Please contact the [Planning Group](../../subgroup/planning) for the invitation link. : korea-sg-planning@lists.openchainproject.org
+* Please contact the [Steering Committee](../steering-committee) for the invitation link. : korea-sg-planning@lists.openchainproject.org

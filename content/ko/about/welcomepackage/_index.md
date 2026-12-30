@@ -97,7 +97,7 @@ OpenChain Korea Work Group(KWG)은 멤버들 간의 원활한 소통과 정보 �
 
 ##### 가입 문의:
 
-OpenChain KWG 가입과 관련하여 추가적인 문의사항이 있으시면 [Steering Committee](https://korea-wg.openchainproject.org/subgroup/planning/)로 연락 주시기 바랍니다.
+OpenChain KWG 가입과 관련하여 추가적인 문의사항이 있으시면 [Steering Committee](https://korea-wg.openchainproject.org/about/steering-committee/)로 연락 주시기 바랍니다.
 
 
 ##### 메일링 리스트 사용 가이드:
@@ -400,7 +400,7 @@ Subgroup 활동을 통해 회원들은 자신의 전문 분야에서 더욱 깊�
 
 ## 7. OpenChain KWG 운영위원회 소개
 
-OpenChain Korea Work Group(KWG)의 [운영위원회(Steering Committee)](https://korea-wg.openchainproject.org/subgroup/planning/)는 KWG의 핵심 운영 조직으로, 그룹의 전반적인 방향성과 활동을 이끌어가는 중요한 역할을 담당합니다.
+OpenChain Korea Work Group(KWG)의 [운영위원회(Steering Committee)](https://korea-wg.openchainproject.org/about/steering-committee/)는 KWG의 핵심 운영 조직으로, 그룹의 전반적인 방향성과 활동을 이끌어가는 중요한 역할을 담당합니다.
 
 ### 운영위원회의 목적
 
